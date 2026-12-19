@@ -6,6 +6,8 @@
 
 > **Preprint. This manuscript has not been peer reviewed.**
 
+[![DOI for reproduction materials v1.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25417627.svg)](https://doi.org/10.5281/zenodo.25417627) · Reproduction materials [v1.0.0](https://github.com/Theclimateguy/Biological-foundation-of-macroeconomy/releases/tag/v1.0.0)
+
 [Read the paper (PDF)](article.pdf) · [LaTeX source](article.tex) · [Mathematical appendices](proofs.tex) · [Citation](CITATION.cff)
 
 A nut can feed a family today or grow into a tree that feeds its descendants. Which features of capital accumulation follow from that biological trade-off? Which depend on how we measure the stock, divide the harvest, and learn from one another?
