@@ -1,0 +1,98 @@
+[
+  {
+    "x0": 0.4,
+    "community": "A",
+    "model": 1,
+    "mean": 0.7402,
+    "variance": 0.019203960000000003,
+    "D": 1.438722328749718,
+    "initial_stock_term": 0.4462871026284194,
+    "composition_term": 1.7984029109371473,
+    "limit": 2.2446900135655667,
+    "integrated": 2.244690013566978
+  },
+  {
+    "x0": 0.4,
+    "community": "A",
+    "model": 2,
+    "mean": 0.7402,
+    "variance": 0.019203960000000003,
+    "D": 1.438722328749718,
+    "initial_stock_term": 0.916290731874155,
+    "composition_term": 1.7984029109371473,
+    "limit": 2.7146936428113024,
+    "integrated": 2.714693642811654
+  },
+  {
+    "x0": 0.4,
+    "community": "B",
+    "model": 1,
+    "mean": 0.7402,
+    "variance": 0.019203960000000006,
+    "D": 0.7660385655534221,
+    "initial_stock_term": 0.4462871026284194,
+    "composition_term": 0.9575482069417776,
+    "limit": 1.403835309570197,
+    "integrated": 1.4038353095701661
+  },
+  {
+    "x0": 0.4,
+    "community": "B",
+    "model": 2,
+    "mean": 0.7402,
+    "variance": 0.019203960000000006,
+    "D": 0.7660385655534221,
+    "initial_stock_term": 0.916290731874155,
+    "composition_term": 0.9575482069417776,
+    "limit": 1.8738389388159327,
+    "integrated": 1.8738389388162584
+  },
+  {
+    "x0": 0.625,
+    "community": "A",
+    "model": 1,
+    "mean": 0.7402,
+    "variance": 0.019203960000000003,
+    "D": 1.438722328749718,
+    "initial_stock_term": 0.0,
+    "composition_term": 1.7984029109371473,
+    "limit": 1.7984029109371473,
+    "integrated": 1.7984029109371036
+  },
+  {
+    "x0": 0.625,
+    "community": "A",
+    "model": 2,
+    "mean": 0.7402,
+    "variance": 0.019203960000000003,
+    "D": 1.438722328749718,
+    "initial_stock_term": 0.0,
+    "composition_term": 1.7984029109371473,
+    "limit": 1.7984029109371473,
+    "integrated": 1.7984029109375093
+  },
+  {
+    "x0": 0.625,
+    "community": "B",
+    "model": 1,
+    "mean": 0.7402,
+    "variance": 0.019203960000000006,
+    "D": 0.7660385655534221,
+    "initial_stock_term": 0.0,
+    "composition_term": 0.9575482069417776,
+    "limit": 0.9575482069417776,
+    "integrated": 0.9575482069419077
+  },
+  {
+    "x0": 0.625,
+    "community": "B",
+    "model": 2,
+    "mean": 0.7402,
+    "variance": 0.019203960000000006,
+    "D": 0.7660385655534221,
+    "initial_stock_term": 0.0,
+    "composition_term": 0.9575482069417776,
+    "limit": 0.9575482069417776,
+    "integrated": 0.9575482069419796
+  }
+]

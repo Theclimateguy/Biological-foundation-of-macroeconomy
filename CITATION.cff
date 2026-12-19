@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint. It has not been peer reviewed."
+title: "Reproduction materials for The Biological Foundations of the Macroeconomy"
+authors:
+  - family-names: Sotiriadi
+    given-names: Nazar
+    orcid: "https://orcid.org/0009-0006-1116-896X"
+repository-code: "https://github.com/Theclimateguy/Biological-foundation-of-macroeconomy"
+date-released: 2026-12-19
+preferred-citation:
+  type: unpublished
+  title: "The Biological Foundations of the Macroeconomy: Regeneration, Accumulation, and the Cost of Adjustment"
+  authors:
+    - family-names: Sotiriadi
+      given-names: Nazar
+      orcid: "https://orcid.org/0009-0006-1116-896X"
+  year: 2026
+  notes: "Preprint. This manuscript has not been peer reviewed."
+  url: "https://github.com/Theclimateguy/Biological-foundation-of-macroeconomy"

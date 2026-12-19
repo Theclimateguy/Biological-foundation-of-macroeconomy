@@ -1,0 +1,9 @@
+build/
+__pycache__/
+.venv/
+.DS_Store
+*.aux
+*.out
+*.log
+.ruff_cache/
+formal/.lake/

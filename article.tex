@@ -1,0 +1,172 @@
+% !TeX program = xelatex
+% Preprint. This manuscript has not been peer reviewed.
+\input{style.tex}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\sffamily\small\color{accent}EVOLUTIONARY ECONOMICS \hfill \textbf{PREPRINT} \quad 19 December 2026}\par
+\vspace{5mm}
+\noindent{\displayface\color{ink}\fontsize{22}{26}\selectfont The Biological Foundations\\of the Macroeconomy\par}
+\vspace{1mm}
+\noindent{\fontsize{15}{19}\selectfont\itshape\color{accent}Regeneration, Accumulation, and the Cost of Adjustment\par}
+\vspace{3mm}
+\noindent{\sffamily\bfseries\color{ink}Nazar Sotiriadi}\quad{\sffamily\small\href{https://orcid.org/0009-0006-1116-896X}{ORCID 0009-0006-1116-896X}}\par
+\vspace{1mm}
+\noindent{\sffamily\small\color{copper}This preprint has not been peer reviewed.}\par
+\vspace{4mm}
+\begingroup\small\noindent{\sffamily\bfseries\color{copper}Abstract}\enspace
+Which features of the law of capital accumulation follow from the biology of a renewable resource, and which depend on how we measure it? We study an economy in which the same nut can feed a person or grow into a tree. When gross output and harvest are measured independently and time is measured by the calendar, a constant depreciation rate requires a specific relation between seed establishment and tree mortality. We derive a necessary and sufficient condition and show that two groves with identical sustainable harvests at every viable density can differ in whether they satisfy it. We then introduce a choice between gathering and fishing, a rule for sharing the harvest, and learning by imitation. For a family of regeneration laws, we derive an exact expression for the cumulative shortfall in food consumption during adjustment. The rate of regeneration determines the cost of restoring the grove. For communities starting with the same stock, the difference in their losses depends on the initial distribution of work schedules and is invariant to a common change in the rate of regeneration. In the population model, this difference can be arbitrarily large even when the two communities have the same mean and variance of time spent gathering. We establish the conditions under which the two contributions to the shortfall can be separated.\par\endgroup
+\vspace{3mm}{\color{rulecolour}\hrule height .6pt}\vspace{4mm}
+\noindent A nut carried off by a jay is lost to the gatherer who comes a moment too late. Is it lost to the grove? If the bird cracks the shell and eats the kernel, the matter is settled. If it buries the nut and never returns, a future gatherer may owe a harvest to that very bird.
+
+Now put a person in the jay's place. Knowing how many nuts were taken tells us little about how many trees will grow. Once we know what became of the seeds, we can sometimes dispense with knowing who took them. Here, at least, human economic activity and the foraging behavior of other species have something in common that we can describe precisely.
+
+Suppose now that the grove belongs to a village. How much of the day's harvest may a family keep? What share will it receive if it spends tomorrow fishing? Change the custom by which the villagers divide the nuts and, though no tree will register the change that day, in a few years we may scarcely recognize the grove.
+
+We ask how this comes about. By natural capital we mean the living stock on which future harvests depend. We measure food in common units of nutritional value and use calendar time unless otherwise stated.
+
+\folio{People and trees}
+\parttitle{1}{What remains after the harvest}
+Let $x$ measure the stock of mature trees, $P(x)$ the gross output of nuts per unit of time, $A(x)$ the probability that a nut left in place grows into a mature tree, and $B(x)$ the number of trees that die per unit of time. Stocks and flows refer to the same area. Each nut contains one seed. For now, we neglect the time from germination to maturity and assume that the current stock suffices to describe regeneration.
+
+Consumers of species $j$ remove $d_j$ nuts per unit of time, with total harvest $d=\sum_jd_j\le P(x)$. Write $a_j(x)$ for the probability that a nut removed by species $j$ gives rise to a tree within the area under study. If, at a given density, these probabilities are independent of the amount harvested, counting recruits and deaths gives
+\begin{equation}
+ \dot x=A(P-d)+\sum_j a_jd_j-B=AP-B-\sum_j(A-a_j)d_j .
+\end{equation}
+Reallocating an amount $\Delta$ of the harvest from species $k$ to species $j$ changes the rate of regeneration by $(a_j-a_k)\Delta$. Hence, for $P(x)>0$ and unrestricted reallocation across species, the total harvest at a given density determines the rate of regeneration if and only if all the $a_j$ coincide. Hereafter we assume that all harvested seeds are consumed and destroyed, so $a_j=0$.
+
+\plate{cycle}{1}{\textbf{How sharing today's harvest changes tomorrow's grove.} Families imitate one another's ways of dividing their working day. Their collective choices determine the harvest and hence the number of seeds left to regenerate the grove. The changing grove, in turn, alters the relative rewards of the two occupations.}
+
+Equation (1) describes the last link in the cycle. For a small grove it gives the conditional mean rate of change of the stock. Appendix A derives the deterministic approximation for a large grove and discusses its limits.
+
+\folio{Measuring natural capital}
+\parttitle{2}{A measure of natural capital}
+How many nuts would have to remain on the ground to replace the trees that die? Let $P,A,B$ be positive and continuously differentiable on an open interval of stocks. Denote the seed requirement for replacement by $R$ and the remaining output by $H$.
+\begin{equation}
+ R(x)=\frac{B(x)}{A(x)},\qquad H(x)=P(x)-R(x),\qquad \dot x=A(x)[H(x)-d].
+\end{equation}
+When $H\ge0$, harvesting $d=H$ leaves the stock unchanged. When $H<0$, even the entire crop falls short of replacement. Thus $R$ measures a requirement whether or not the grove can meet it.
+
+\minor{Net growth.}
+In fisheries economics, natural growth and catch are expressed in the same units [1]. In a grove we count trees and eat nuts. To make the units commensurate, define
+\[
+ Z(x)=\int_{x_{\rm ref}}^x\frac{du}{A(u)},\qquad \dot Z=H(x(Z))-d .
+\]
+For a general law $\dot x=f(x,d)$, such a representation exists exactly when $f=U(x)-A(x)d$ with continuous $A>0$. Indeed, the identity $Z'f=G(Z)-d$ for all $d$ requires $f=(G(Z)-d)/Z'$. The converse follows from the integral for $Z$. Among $C^1$ measures with $Z'>0$, only the choice of origin is free.
+
+\minor{Gross output.}
+We now require more. Suppose that gross output is measured independently, the unit of time is fixed, and $\delta>0$ is given. Is there an increasing measure $K=\phi(x)$ such that for every $0\le d\le P(x)$,
+\begin{equation}
+ \dot K=F(K)-d-\delta K,\qquad F(\phi(x))=P(x)?
+\end{equation}
+\noindent\textbf{Theorem 1.} Such a $C^1$ measure with $\phi'>0$ exists if and only if
+\highlight{\lambda(x):=A(x)\frac{d}{dx}\left(\frac{B(x)}{A(x)}\right)\equiv\delta .}
+Comparing two distinct harvests at the same stock gives $\phi'A=1$. The terms independent of harvest then give $\delta\phi=B/A=R$. Differentiation yields the condition. Conversely, under this condition $K=R/\delta$ satisfies (3).\qedmark
+
+Under $y=\psi(x)$ with $\psi'>0$, both $A$ and $B$ acquire a factor of $\psi'$, while the derivative of $R$ is divided by $\psi'$. Thus $\lambda$ is invariant. Along a trajectory, $\dot R=\lambda(H-d)$. The same seed deficit changes future replacement needs at different rates when $\lambda$ differs. The change of coordinates follows a familiar principle in control theory [2]. The substantive restriction is that measured gross output must be preserved. If we may call $G(Z)+\delta Z$ gross output, any $\delta$ will do.
+
+\folio{Two groves}
+\parttitle{3}{Two groves}
+Let $x$ now be the fraction of occupied sites, $0<x<1$. Choose units such that $P=x$. In the first grove, a seed lands at a random site and takes root if the site is vacant. Trees die at a constant per capita rate $r$, where $0<r<1$. This is a version of Levins's model of colonization [3]. In the second grove, at any given density, multiply both the probability of establishment and the mortality rate by the fraction of vacant sites. Both cases fit the equation
+\begin{equation}
+ \dot x=h(x)[(1-x)(x-d)-rx],\qquad h_{\rm I}=1,\quad h_{\rm II}=1-x .
+\end{equation}
+Here $A=h(x)(1-x)$ and $B=h(x)rx$. Interpreting $A$ as a probability requires $h(x)(1-x)\le1$. In both groves $R=rx/(1-x)$. It follows that
+\[
+ P=\frac{R}{r+R},\qquad \lambda=\frac{rh(x)}{1-x}.
+\]
+Equal increments in the seed requirement correspond to ever smaller increments in output. This is the biological meaning of the concavity of $P$ in $R$. Output per tree is constant throughout.
+
+\plate{stocks}{2}{\textbf{What a sustainable harvest cannot tell us.} At $r=3/16$ both groves yield the same surplus $H$ per unit of time at every sustainable density. The right panel shows the change in the seed requirement per unit increase in $Z$. The units of $\lambda$ are inverse time.}
+
+Set $K=R/r=x/(1-x)$. In grove II, calendar time gives
+\highlight{\dot K=\frac{K}{1+K}-d-rK.}
+In grove I, the entire right-hand side carries a factor of $1+K$. We can recover the displayed equation by changing the clock to $d\tau=(1+K)\,dt$. But the number of nuts consumed per unit of $\tau$ is then $d/(1+K)$. A change of clock also requires us to rescale the rate at which families learn. Below we compare the two groves over the same calendar period under identical learning conditions.
+
+\minor{The depletion threshold.}
+Let a consumer take a constant fraction $u$ of the crop. Then $\dot x=h(x)x[(1-u)(1-x)-r]$. For $u<1-r$, the stock converges to $1-r/(1-u)$ from any interior starting point. For $u\ge1-r$, it converges to zero. The threshold is the same in both groves for every consumer that destroys the harvested seeds.
+
+\folio{Labor and distribution}
+\parttitle{4}{How a sharing rule changes the stock}
+A family gathers $x$ units of food in a day in the grove or catches $w$ units in a day on the river. Fish are abundant. The population and the area of the grove per family are fixed. Families of type $i$ spend a fraction $e_i$ of the day gathering and account for a share $p_i$ of the community. Mean gathering time is $E=\sum_i p_i e_i$, and $d=xE$. Gatherers keep a fraction $a$ of their nuts. The rest are divided equally among all families. Each family eats its own fish. Individual and mean consumption are therefore
+\begin{equation}
+ c_i=w(1-e_i)+axe_i+(1-a)xE,\qquad Y=w+(x-w)E.
+\end{equation}
+The share $a$ has vanished from the expression for $Y$. Tomorrow its effect will be apparent in the work the villagers see their neighbors doing.
+
+\minor{Whom do families imitate?}
+When two families meet at random, the better the other family eats, the more readily a family adopts its schedule. Let the switching rate be proportional to the positive part of the difference in consumption. Subtracting the reverse flow from $bp_ip_j[c_i-c_j]_+$ and summing gives, for $b>0$,
+\begin{equation}
+ \dot p_i=bp_i(e_i-E)(ax-w),\qquad
+ \dot E=b\,\operatorname{Var}_p(e)(ax-w).
+\end{equation}
+Similar feedback between resource stocks and strategy frequencies appears in models of harvesting [4] and evolutionary games [5]. When $ax<w<x$, an hour of gathering yields more food for the village, yet the family that fishes longer eats better. If schedules differ, mean gathering time falls.
+
+\minor{How much food can the community obtain?}
+For constant $E<1-r$, the positive stationary stock is $1-r/(1-E)$ in both groves. An extra hour in the grove is worthwhile so long as the gain in sustainable harvest $Q(E)=E[1-r/(1-E)]$ exceeds the catch forgone. For $0<w<1-r$, the condition $Q'(\Eh)=w$ gives
+\begin{equation}
+ q=\sqrt{r(1-w)},\quad \Xh=1-q,\quad \Eh=1-r/q,\quad \Yh=1+r-2q .
+\end{equation}
+No sequence of work schedules can yield a long-run average above $\Yh$ (Appendix B). For different schedules to coexist at this density we need $a\Xh=w$. This recovers Sen's rule [6] when the entire product is distributed. The gatherer's share equals the elasticity of sustainable harvest with respect to gathering labor,
+\[
+ a=\frac{w}{\Xh}=\frac{\Eh Q'(\Eh)}{Q(\Eh)} .
+\]
+At $w=1/4$, $r=3/16$, sustainable nut harvest peaks at $x=1-\sqrt r\simeq0.567$. With fish included, consumption peaks at $\Xh=0.625$. The village leaves more trees standing when the river can provide a livelihood. Each family keeps two fifths of its harvest before the common pool is divided. We assume compliance with this custom. How the village came to adopt it remains unexplained by tree biology or imitation alone.
+
+\folio{The cost of adjustment}
+\parttitle{5}{The cost of changing occupations}
+Suppose a fire has destroyed part of the hazel grove. To help it recover, the villagers must gather fewer nuts. Are there families from whom the others can learn to live chiefly by fishing?
+
+Let $L_T=\int_0^T(\Yh-Y(t))\,dt$ denote the cumulative food shortfall per family. A surplus offsets a deficit. Assume $0\le e_1<\dots<e_n\le1$, $p_i^0>0$, $\sum p_i^0=1$, and $e_1<\Eh<e_n$. Families can imitate only existing schedules. To measure how far the initial distribution must change, we minimize relative entropy subject to the target mean,
+\[
+ D_*=\min_{\substack{m_i\ge0,\ \sum m_i=1\\ \sum m_i e_i=\Eh}}
+      \sum_i m_i\ln\frac{m_i}{p_i^0},\qquad 0\ln0=0 .
+\]
+\textbf{Theorem 2.} Let $0<w<1-r$, $b>0$, $0<x_0<1$, and let $h$ be positive, bounded above, and continuously differentiable on $(0,1)$. Under the sharing rule $a=w/\Xh$, solutions of (4) and (6) converge to $x=\Xh$, $E=\Eh$. With $v=q/r$,
+\begin{equation}
+ \boxed{\displaystyle L_\infty=
+ \underbrace{(v-1)\int_{x_0}^{\Xh}\frac{du}{u\,h(u)}}_{\text{initial stock}}
+ +\underbrace{\frac{v}{ba}\,D_*}_{\text{distribution of schedules}} .}
+\end{equation}
+The first term depends on how quickly the grove regenerates. It is negative if the grove is initially denser than the optimum. The second term is always nonnegative. For two communities with the same $x_0,r,w,b$, the difference between their losses is independent of the common function $h$. Their individual paths can be quite sensitive to it.
+
+\plate{paths}{3}{\textbf{Community A in two groves.} Initially, 40\% of sites are occupied. The horizontal line on the left marks $\Xh=0.625$. Labels on the right give the limiting shortfall per family from (8). Both groves share the same clock and imitation rate $b=4$.}
+
+The role of relative entropy in selection and learning is well established [7, 8]. Piñero and colleagues [9] relate initial frequencies to losses in physical output. Here, as families change occupations, each community also changes the subsequent history of its own grove.
+
+\folio{Strategy diversity}
+\parttitle{6}{One family in a thousand}
+Suppose there are just four work schedules. Both communities devote $74.02\%$ of their working time to gathering. The variance of the fraction of the day spent in the grove is also the same, $0.01920396$. At equilibrium, gathering will take up half the working day. Only one of the four schedules allows a family to spend more than half the day on the river.
+
+\tbl{1}{Initial distribution of families and cumulative food shortfall}
+\begingroup\small
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Fraction of day gathering}&\multicolumn{2}{c}{$L_\infty$ at $x_0=0.4$}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-7}
+Families per thousand & 0.1 & 0.6 & 0.7 & 0.9 & Grove I & Grove II\\\midrule
+Community A & 1&410&180&409&2.2447&2.7147\\
+Community B & 21&90&580&309&1.4038&1.8738\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent Model calculations with $w=1/4$, $r=3/16$, $b=4$, $a=2/5$. One unit of food is the amount a family gathers in a full day when every suitable site is occupied.\par\endgroup
+
+In community A, one family in a thousand knows the schedule that at least a fifth of all families will eventually need to follow. In community B, twenty-one families already follow it. In the first grove the two communities differ in their losses by $0.8409$ units of food per family. In the second the gap is the same. Moving from the first grove to the second adds $0.4700$ units to each community's shortfall per family. Indeed, the first term of (8) increases by
+\[
+ (v-1)\int_{x_0}^{\Xh}\left[\frac{1}{u(1-u)}-\frac1u\right]du
+ =(v-1)\ln\frac{1-x_0}{1-\Xh}.
+\]
+If $x_0=\Xh$, the extra cost vanishes, even though tree density changes along the path to equilibrium.
+
+\minor{Why two moments may not suffice.}
+Let $\varepsilon$ be the initial share of families on the first schedule. Even if all other families spend only six tenths of the day in the grove, reaching a mean of $1/2$ requires at least $(0.6-0.5)/(0.6-0.1)=1/5$ of families to adopt or retain the first schedule. Holding the first two moments fixed, we can let $\varepsilon$ fall so that $L_\infty=\tfrac14\ln(1/\varepsilon)+O(1)$ (Appendix C). In a village of a thousand families, a schedule still in use can have a share no smaller than one thousandth.
+
+The reason is simple. A family that has taken up fishing can set an example for its neighbors. The fewer such families there are at the outset, the less often their neighbors encounter someone to learn from. In this model, a forgotten way of making a living cannot be reinvented.
+
+\minor{Scope of the result.}
+The equality of the two gaps in losses depends on how the labor share that maintains the stock varies with gross output. Appendix C gives an exact criterion for the separation in (8). Changing this relationship can destroy the separation. Changing the rate of regeneration while preserving the relationship leaves it intact.
+
+\input{discussion.tex}
+\input{proofs.tex}
+\end{document}
