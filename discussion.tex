@@ -1,26 +1,13 @@
-\folio{Conclusions and references}
-\parttitle{7}{What the harvest can tell us}
-Suppose that each year we record how many nuts the villagers can take without reducing the number of trees. The records of the two groves will be indistinguishable. To tell them apart, we need to see what happens when the villagers depart from their customary harvest.
+\section{Implications and limits}\label{sec:imp}
+If at most a share $s$ can follow schedule $0.1$ and the others can choose $0.6$ or $0.9$, minimum effort is $0.6-0.5s$. Maintaining $c=0.55$ requires $s\ge1/30$, whereas attaining the unconstrained optimum requires $s\ge1/5$. These are capacities under immediate assignment. Under imitation, a smaller initial group may teach others over time.
 
-Compare two harvest rates at the same $x$. In (2), $A=-\Delta\dot x/\Delta d$ and $H=d+\dot x/A$. An independent measure of gross output gives $R=P-H$. Repeating the comparison at several densities allows us to estimate $\lambda=dR/dZ$. Three or more harvest rates also allow us to test whether the effect of harvest is proportional to the amount taken. A causal interpretation requires variation in harvest that is independent of growing conditions.
+With all schedules available, a feasible floor up to $\Xh$ costs nothing in long-run food output. A higher feasible floor costs $(c-\Xh)^2/(1-c)$ per day. Whether extra ecosystem services justify that cost depends on values outside the model. Delayed maturity, finite populations and switching costs also qualify the comparison (Appendix F).
 
-When regeneration is nonlinear, alternating heavy harvesting with periods of rest can yield more food than the best constant regime. Appendix D gives an example and derives a bound on average consumption for a single stock. The argument draws on existing results on averaging controls [10, 11]. When many years elapse between seed production and maturity, predicting the future of the grove may also require the age distribution of its trees.
+The practical distinction is between how many households use a skill today and how many could use it tomorrow. The first helps predict losses during recovery. The second can determine whether a community can maintain its resource at all.
 
-\minor{Conclusion.}
-If only birds visited the grove, enough seeds would still have to survive to replace the trees that die. In this precise sense, one condition for accumulation is independent of the presence of human beings. To know how much food people will forgo, however, we must also know how they share the harvest and from whom they can learn the skills they will need tomorrow. Even on identical land, with the same average labor input, that knowledge changes the answer.
-
-\smallskip
-\noindent{\sffamily\bfseries\small\color{accent}References}\par
-\begingroup\fontsize{9.4}{10.65}\selectfont\setlength{\parskip}{1.5pt}
-\refitem{1}{Clark C. W., Munro G. R. \href{https://academicweb.nd.edu/~lemmon/courses/bios60581/lectures/lect3/clark1975economics.pdf}{The Economics of Fishing and Modern Capital Theory. A Simplified Approach}. J. Environ. Econ. Manage. 1975. 2. 92–106.}
-\refitem{2}{Krener A. J. \href{https://www.math.ucdavis.edu/~krener/1-25/2.SICON73.pdf}{On the Equivalence of Control Systems and the Linearization of Nonlinear Systems}. SIAM J. Control. 1973. 11. 670–676.}
-\refitem{3}{Levins R. \doi{10.1093/besa/15.3.237}{Some Demographic and Genetic Consequences of Environmental Heterogeneity for Biological Control}. Bull. Entomol. Soc. Am. 1969. 15. 237–240.}
-\refitem{4}{Noailly J., van den Bergh J. C. J. M., Withagen C. A. A. M. \href{https://research.vu.nl/ws/files/1894931/evolutionofharvesting.pdf}{Evolution of Harvesting Strategies. Replicator and Resource Dynamics}. J. Evol. Econ. 2003. 13. 183–200.}
-\refitem{5}{Tilman A. R., Plotkin J. B., Akçay E. \doi{10.1038/s41467-020-14531-6}{Evolutionary Games with Environmental Feedbacks}. Nat. Commun. 2020. 11. 915.}
-\refitem{6}{Sen A. K. \href{https://cooperative-individualism.org/sen-amartya_labour-allocation-in-a-cooperative-1966-oct.pdf}{Labour Allocation in a Cooperative Enterprise}. Rev. Econ. Stud. 1966. 33. 361–371.}
-\refitem{7}{Karev G. P. \href{https://arxiv.org/abs/0901.2378}{Replicator Equations and the Principle of Minimal Production of Information}. Bull. Math. Biol. 2010. 72. 1124–1142.}
-\refitem{8}{Cheung Y. K., Piliouras G. \href{https://proceedings.mlr.press/v139/cheung21a.html}{Online Optimization in Games via Control Theory. Connecting Regret, Passivity and Poincaré Recurrence}. PMLR. 2021. 139. 1855–1865.}
-\refitem{9}{Piñero J. et al. \doi{10.1038/s42005-026-02527-5}{Information Bounds Production in Replicator Systems}. Commun. Phys. 2026. 9. 120.}
-\refitem{10}{Bright I. \href{https://arxiv.org/pdf/1311.0328}{Planar Infinite-Horizon Optimal Control Problems with Weighted Average Cost and Averaged Constraints, Applied to Cheeger Sets}. arXiv:1311.0328v1. 2013.}
-\refitem{11}{Rokhlin D. B., Usov A. \href{https://arxiv.org/pdf/1602.07123}{Rational Taxation in an Open Access Fishery Model}. arXiv:1602.07123v1. 2016.}
-\endgroup
+\section*{Statements and Declarations}
+\paragraph{Funding} The author funded this research personally and received no external funding.
+\paragraph{Competing interests} The author declares no competing interests.
+\paragraph{Author contributions} Nazar Sotiriadi conceived the study, developed the model and prepared the manuscript. ORCID \url{https://orcid.org/0009-0006-1116-896X}.
+\paragraph{Data and code availability} All results are theoretical or simulated. The \href{https://github.com/Theclimateguy/Biological-foundation-of-macroeconomy}{project repository} contains the Python scripts and parameters for both tables, all figures and the numerical checks. Run \texttt{figures.py}, \texttt{nonlinear.py}, \texttt{audit.py} and \texttt{policy.py}. The original examples and earlier preprint are archived at \url{https://doi.org/10.5281/zenodo.25417627} \citep{archive}. The analysis of restricted effort and stock floors was added after that release. Figures were generated with Matplotlib.
+\paragraph{Use of generative AI} OpenAI's ChatGPT (Codex) assisted with literature searches, drafting and revising the English text, mathematical discussion of model extensions, and preparation of the submission files. The author is responsible for the content of the manuscript.

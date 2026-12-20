@@ -117,5 +117,8 @@ def audit(directory):
 
 
 if __name__ == "__main__":
+    from policy import check
+
     base = Path(__file__).resolve().parent
+    check(json.loads((base / "parameters.json").read_text()))
     (base / "audit.json").write_text(json.dumps(audit(base), indent=2) + "\n")

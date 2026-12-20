@@ -1,4 +1,4 @@
-\documentclass[12pt,a4paper]{article}
+\documentclass[11pt,a4paper]{article}
 \usepackage[left=24mm,right=24mm,top=24mm,bottom=23mm,headheight=15pt,headsep=9mm]{geometry}
 \usepackage{fontspec,polyglossia,amsmath,unicode-math,graphicx,xcolor,fancyhdr}
 \setdefaultlanguage[variant=american]{english}
@@ -6,6 +6,8 @@
 \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\IfFontExistsTF{Libertinus Serif}{\setmainfont{Libertinus Serif}}{\setmainfont{DejaVu Serif}}}
 \IfFontExistsTF{Arial}{\setsansfont{Arial}}{\IfFontExistsTF{Libertinus Sans}{\setsansfont{Libertinus Sans}}{\setsansfont{DejaVu Sans}}}
 \IfFontExistsTF{STIX Two Math}{\setmathfont{STIX Two Math}}{\setmathfont{Latin Modern Math}}
+\usepackage{amsthm,natbib}
+\setcitestyle{authoryear,round,aysep={}}
 \usepackage[unicode,colorlinks,linkcolor=accent,urlcolor=accent,citecolor=accent]{hyperref}
 \hypersetup{pdfauthor={Nazar Sotiriadi},pdfsubject={Preprint. This manuscript has not been peer reviewed.},pdfkeywords={natural capital, resource economics, economic dynamics, relative entropy, social learning}}
 \pagestyle{fancy}\fancyhf{}
@@ -13,7 +15,7 @@
 \setlength{\parindent}{1.3em}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{1.8em}
-\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+
 \usepackage{booktabs,colortbl}
 \definecolor{ink}{HTML}{173536}
 \definecolor{accent}{HTML}{12685F}
@@ -21,23 +23,20 @@
 \definecolor{mist}{HTML}{F0F5F0}
 \definecolor{rulecolour}{HTML}{B3C8BD}
 \IfFontExistsTF{Georgia}{\newfontfamily\displayface{Georgia}}{\newcommand{\displayface}{\rmfamily\bfseries}}
-\hypersetup{pdftitle={The Biological Foundations of the Macroeconomy: Regeneration, Accumulation, and the Cost of Adjustment}}
-\fancyhead[L]{\sffamily\small\color{accent} Biological foundations of the macroeconomy}
-\fancyhead[R]{\sffamily\small\color{ink}\rightmark}
+\hypersetup{pdftitle={Natural Capital, Social Learning, and the Economic Value of Adaptive Capacity}}
+\fancyhead[L]{\sffamily\small\color{accent} Natural capital and adaptive capacity}
+\fancyhead[R]{\sffamily\small\color{ink}Nazar Sotiriadi}
 \renewcommand{\headrulewidth}{.52pt}
 \let\oldheadrule\headrule
 \renewcommand{\headrule}{{\color{rulecolour}\oldheadrule}}
-\newcommand{\parttitle}[2]{\par\noindent{\displayface\color{ink}\fontsize{17}{21}\selectfont\textcolor{copper}{#1}\quad #2\par}\vspace{6pt}\noindent\ignorespaces}
-\newcommand{\minor}[1]{\par\vspace{5pt}\noindent{\sffamily\bfseries\color{accent}#1}\quad\ignorespaces}
-\newcommand{\plate}[3]{\par\vspace{5pt}\noindent\includegraphics[width=\linewidth]{figures/#1.pdf}\par\nobreak\begingroup\small\noindent{\sffamily\bfseries\color{accent}Figure #2}\enspace #3\par\endgroup\vspace{3pt}}
-\newcommand{\tbl}[2]{\par\medskip\noindent{\sffamily\small\bfseries\color{accent}Table #1}\enspace {\small\bfseries #2}\par\nobreak}
-\newcommand{\Xh}{\widehat x}
-\newcommand{\Eh}{\widehat E}
-\newcommand{\Yh}{\widehat Y}
-\newcommand{\folio}[1]{\newpage\markright{#1}}
-\linespread{1.035}
-\AtBeginDocument{\arrayrulecolor{rulecolour}\setlength{\abovedisplayskip}{8pt}\setlength{\belowdisplayskip}{8pt}}
 
-\newcommand{\highlight}[1]{\[\begingroup\setlength{\fboxsep}{7pt}\colorbox{mist}{$\displaystyle\quad#1\quad$}\endgroup\]}
-\newcommand{\qedmark}{\hfill\textcolor{accent}{\rule{4pt}{4pt}}}
-\newcommand{\refitem}[2]{\par\noindent\hangindent=2.2em\makebox[2.2em][l]{\textcolor{accent}{[#1]}}#2\par}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\Xh}{\widehat{x}}
+\newcommand{\Eh}{\widehat{E}}
+\newcommand{\Yh}{\widehat{Y}}
+\newcommand{\highlight}[1]{\[#1\]}
+\newcommand{\qedmark}{\hfill\qedsymbol}
+\newcommand{\bibcommenthead}{}
+\hypersetup{bookmarksdepth=2}
+\raggedbottom

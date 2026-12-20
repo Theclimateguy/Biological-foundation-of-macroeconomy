@@ -1,6 +1,5 @@
-\folio{Appendix A}
-\parttitle{A}{From individual events to accumulation}
-\minor{A large population.}
+\section{From individual events to accumulation}
+\paragraph{A large population} Following the jump-process approximation of \citet{r23}, we give a finite-horizon bound for the grove.
 Let the density $x_N$ jump by $\pm1/N$ at rates $N\ell_\pm$. Set $\ell_+=A(P-d)+\sum_j a_jd_j$ and $\ell_-=B$. For the given harvest rules, assume that the process remains within the admissible bounds, $\ell_++\ell_-\le M$, and $f(t,x)=\ell_+-\ell_-$ is uniformly Lipschitz in $x$ with constant $L$. Time dependence is measurable. Then
 \[
  M_N(t)=x_N(t)-x_N(0)-\int_0^t f(s,x_N(s))\,ds
@@ -10,15 +9,15 @@ is a martingale. Its predictable quadratic variation up to $T$ is at most $MT/N$
  \mathbb E\sup_{t\le T}|x_N(t)-x(t)|^2
  \le 2e^{2LT}\bigl(\mathbb E|x_N(0)-x(0)|^2+4MT/N\bigr).
 \]
-If the initial states converge in mean square, we obtain convergence on every fixed time interval. The limits as $T\to\infty$ in the paper concern the deterministic system. In a finite population this argument does not rule out the chance disappearance of a species or a skill.
+If the initial states converge in mean square, we obtain convergence on every fixed time interval. This finite-horizon approximation does not justify exchanging the large-population and long-time limits. In a finite population this argument does not rule out the chance disappearance of a species or a skill.
 
-\minor{A constant depreciation rate.}
+\paragraph{A constant depreciation rate}
 Let $B=\mu x$, $\mu>0$. Then $\lambda=\mu(1-xA'/A)$. On $(0,l)$, the requirement $\lambda=\delta$ is equivalent to $A=Cx^{1-\delta/\mu}$. If $0<A(0+)<\infty$, only constant $A$ and $\delta=\mu$ remain possible. In grove I these conditions are incompatible with a declining probability of establishment. In grove II the mortality rate also declines.
 
-\minor{Choice of clock.}
+\paragraph{Choice of clock}
 Let $d\tau=s(x)\,dt$, $s>0$. Requiring $dK/d\tau=P-d-\delta K$ with the numerical values of the flows unchanged gives $\phi'A=s$, $\phi'B=s\delta\phi$, hence $K=R/\delta$ and $s=\lambda/\delta$. This representation exists precisely when $R'>0$. If the change to $\tau$ preserves physical quantities of food, the right-hand side must instead be $(P-d)/s-\delta K$. Then $\phi'=1/A$ and $s=R/(\delta K)$ for $K>0$. In particular, the calendar-time measure for grove I with origin at $x=0$ is $Z=-\ln(1-x)$.
 
-\minor{A heterogeneous stock.}
+\paragraph{A heterogeneous stock}
 For $\dot z=b_0(z)-\sum_jg_j(z)d_j$ and given $P(z)=F(K(z))$, the chain rule gives the following necessary and sufficient conditions under independent removals,
 \[
  \nabla K\cdot g_j=1\quad\text{for all }j,\qquad
@@ -26,9 +25,8 @@ For $\dot z=b_0(z)-\sum_jg_j(z)d_j$ and given $P(z)=F(K(z))$, the chain rule giv
 \]
 If output depends only on mature trees and $F$ is strictly increasing, the number of mature trees determines $K$. A harvest affecting only seedlings gives $\nabla K\cdot g_j=0$. A single stock of this kind cannot suffice.
 
-\folio{Appendix B}
-\parttitle{B}{Attainability and the cost of adjustment}
-Assume the conditions of Theorem 2. For $0\le E\le1$ the path stays in $(0,1)$. At the lower boundary this follows from boundedness of $\dot x/x$, and at the upper boundary from $\dot x<0$ for $x>1-r$. For any measurable $E$, define
+\section{Attainability and the cost of adjustment}
+Assume the conditions of Theorem~\ref{th:loss}. For $0\le E\le1$ the path stays in $(0,1)$. At the lower boundary this follows from boundedness of $\dot x/x$, and at the upper boundary from $\dot x<0$ for $x>1-r$. For any measurable $E$, define
 \[
  \Phi_h(x)=\int_w^x\frac{u-w}{h(u)u(1-u)}\,du\ge0 .
 \]
@@ -39,7 +37,7 @@ Substitution from (4), (5), and (7) and integration over time give
 \]
 The bound is attained at the stationary point. Since $Q'=1-r/(1-E)^2$ and $Q''<0$, we obtain (7) with $\Xh>w$ and $0<a<1$.
 
-\minor{Convergence under imitation.}
+\paragraph{Convergence under imitation}
 At $a\Xh=w$, subtracting logarithmic derivatives in (6) yields
 \[
  p_i(t)=p_i(z)=p_i^0 e^{ze_i}/M(z),\quad
@@ -48,61 +46,64 @@ At $a\Xh=w$, subtracting logarithmic derivatives in (6) yields
 \]
 Here $E(z)=(\ln M)'$ increases from $e_1$ to $e_n$ since $E'(z)=\operatorname{Var}_{p(z)}(e)>0$. Let $E(z_*)=\Eh$ and $\pi=p(z_*)$. For any feasible $m$ in the definition of $D_*$, substitution gives
 $D(m\Vert p^0)=D(m\Vert\pi)+z_*\Eh-\ln M(z_*)$.
-Thus $\pi$ is the unique minimizer and $D_*=D(\pi\Vert p^0)$ [7].
+Thus $\pi$ is the unique minimizer and $D_*=D(\pi\Vert p^0)$ \citep{r7}.
 
 Write $D_t=D(\pi\Vert p(t))$. Its derivative with respect to $z$ is $E-\Eh$. Consequently, $\dot D_t=ba(E-\Eh)(x-\Xh)$. Consider the Lyapunov function
 \[
  V=\int_{\Xh}^x\frac{u-\Xh}{h(u)u(1-u)}\,du+\frac{D_t}{ba},
  \qquad \dot V=-\frac{r(x-\Xh)^2}{(1-x)q}.
 \]
-The integral tends to $+\infty$ at both boundaries because $h$ is bounded above. As $|z|\to\infty$, $D_t$ diverges because the target mean is strictly interior. The sublevel sets are compact. The only trajectory with $\dot V\equiv0$ has $x=\Xh$, $z=z_*$. LaSalle's invariance principle gives convergence. The linearization has trace $-h(\Xh)\Xh(1-\Eh)<0$ and determinant $ba\,h(\Xh)\Xh q E'(z_*)>0$. Hence convergence is locally exponential and the shortfall integral converges absolutely.
+The integral tends to $+\infty$ at both boundaries because $h$ is bounded above. As $|z|\to\infty$, $D_t$ diverges because the target mean is strictly interior. The sublevel sets are compact. The only trajectory with $\dot V\equiv0$ has $x=\Xh$, $z=z_*$. LaSalle's invariance principle gives convergence. The linearization in $(x,z)$ has trace $-h(\Xh)\Xh(1-\Eh)<0$ and determinant $ba\,h(\Xh)\Xh q E'(z_*)>0$. Hence convergence is locally exponential and the shortfall integral converges absolutely.
 
-\minor{Integration.}
+\paragraph{Integration}
 Using $1-w=vq$ and $1-\Eh=1/v$ and expanding gives
 \[
  \Yh-Y=(v-1)\frac{\dot x}{xh(x)}-\frac{v}{ba}\dot D_t.
 \]
 For finite $T$, replace the upper limit of integration in (8) by $x(T)$ and $D_*$ by $D_*-D_T$. Taking the limit proves the theorem.\qedmark
 
-\folio{Appendix C}
-\parttitle{C}{When can the two sources of loss be separated?}
-Let $P,A,B$ be positive and continuous on an interval, $d=P(x)E$, $S(x)=H(x)/P(x)$, and $m(x)=A(x)P(x)>0$. Then
-\[
- \dot x=m(x)[S(x)-E],\qquad Y=w+(P(x)-w)E .
-\]
-Where $S<0$, it is only an algebraic extension of the stationary labor share. Replace the return $x$ to a day of gathering by $P(x)$ in consumption and imitation. For a chosen target $x_*$, write $X=P(x_*)>w$, $e=S(x_*)\in(e_1,e_n)$, $a=w/X$, and $Y_*=w+(X-w)e$. Fix any positive distribution $\pi$ with mean $e$. As in Appendix B, $\dot D_t=ba(E-e)(P-X)$.
 
-\minor{Criterion.}
-For a given constant $\gamma$, there exists a $C^1$ function $W$ of the stock such that
+\section{Separation, rarity and checks}
+\paragraph{A fixed comparison mixture}
+For any fixed positive $\pi$ of mean $e$, differentiation of $D_t$ gives
 \[
- Y_*-Y=\dot W(x)-\frac{\gamma}{ba}\dot D_t
+ -\sum_i\pi_i\dot p_i/p_i=ba(E-e)(P-X),\qquad
+ D_0-D_T=\sum_i\pi_i\ln[p_i(T)/p_i^0].
 \]
-at every interior state if and only if, for every $x$,
-\highlight{[P-w-\gamma(P-X)]\,[e-S(x)]=e(P-X).}
-Indeed, putting $C=mW'$ gives an equality of affine functions of $E$,
+The right side of the second identity is the same for all such mixtures, since the log ratios are affine in $e_i$. Only the projection in Appendix B has $D_T\to0$ for the dynamics of Theorem~\ref{th:loss}. In Theorem~\ref{th:sep}, taking $\gamma=0$ leaves the residual $Y_*-[w+(P-w)S]$, the stationary consumption gap where $S$ is feasible.
+
+\paragraph{A perturbation that breaks the identity}
+For $P=x$, change the stationary labor share locally to
 \[
- (X-w)e-(P-w)E=C(S-E)-\gamma(E-e)(P-X).
+ S_\eta(x)=1-\frac{r}{1-x}+\eta(x-\Xh)^2 .
 \]
-Comparing slopes gives $C=P-w-\gamma(P-X)$. Setting $E=e$ gives the criterion. Conversely, if the criterion holds, integrate $W'=C/m$. The slopes and the values at $E=e$ agree, proving the identity.\qedmark
+On a sufficiently small interval around $\Xh$ this share lies strictly between zero and one. Both its value and its slope at $\Xh$ are unchanged. For sufficiently small $|\eta|$ the stationary consumption flow $w+(x-w)S_\eta(x)$ still has a strict local maximum there, since its second derivative at the target is $-2r(1-w)/q^3+2\eta(\Xh-w)$. Yet for every $\eta\ne0$ the numerator of $S_\eta$ over $1-x$ is cubic and does not vanish at $x=1$. It cannot represent a fractional linear function on any open interval. Thus preserving the target and its first-order condition does not suffice for the stock and entropy identity.
 
-Since $e>0$ and $X>w$, the first bracket in the criterion cannot vanish. Thus $S$ must be a fractional linear function of $P$. In (4), $S=1-r/(1-x)$, $\gamma=v$, and $C=(v-1)(1-x)$. The criterion involves $S$, while the speed $m$ determines only $W$. It applies to the stated identity at every horizon. Convergence in the general model requires a separate argument. Appendix B establishes it for (4).
-
-\minor{Moments and rarity.}
-In the order of the schedules in Table 1, set
+\paragraph{Moments and rarity}
+In the order of the schedules in Table~\ref{tab:villages}, set
 \[
  p^0=(0,\ 0.426,\ 0.160,\ 0.414)+\varepsilon(1,-16,20,-5),
- \qquad 0<\varepsilon<0.026625 .
+ \quad 0<\varepsilon<0.026625 .
 \]
-The perturbation is orthogonal to $\mathbf 1,(e_i),(e_i^2)$. The initial first and second raw moments are $0.7402$ and $0.5671$. Any distribution with mean $1/2$ gives the first type weight at least $1/5$, so $D_*\ge\tfrac15\ln(1/\varepsilon)-\ln4$. The distribution $(1/5,4/5,0,0)$ gives an upper bound with the same leading term. Since $v/(ba)=5/4$, (8) yields the claim in Section 6. We take $T\to\infty$ first, then $\varepsilon\downarrow0$.
+The perturbation is orthogonal to $\mathbf 1,(e_i),(e_i^2)$. The initial first and second raw moments are $0.7402$ and $0.5671$. Any distribution with mean $1/2$ gives the first type weight at least $1/5$, so $D_*\ge\tfrac15\ln(1/\varepsilon)-\ln4$. The distribution $(1/5,4/5,0,0)$ gives an upper bound with the same leading term. Since $v/(ba)=5/4$, (8) yields the claim in Section~\ref{sec:rare}. We take $T\to\infty$ first, then $\varepsilon\downarrow0$.
 
-\minor{Bounded losses.}
+\paragraph{Bounded losses}
 Fix $x_0,h,r,w,b$. Let linear equalities on the simplex define the feasible initial distributions, including at least one strictly positive distribution. Let $\rho$ be the smaller of the minimum masses on $e_i\le\Eh$ and $e_i\ge\Eh$, allowing boundary distributions. If $\rho>0$, some weight on each side is at least $\rho/n$. Mixing the two schedules to attain the target gives $D_*\le\ln(n/\rho)$. If one side can have zero mass, approach that distribution by strictly positive mixtures. Every target distribution assigns that side a mass bounded away from zero, since the finitely many schedules on the other side lie strictly beyond the target. The lower bound argument above gives $D_*\to\infty$. Hence $\rho>0$ is necessary and sufficient for losses to be bounded over positive feasible distributions.
 
-\folio{Appendix D}
-\parttitle{D}{A consumption bound for nonlinear harvesting}
-Drop the assumption that the effect of harvest is proportional to the amount taken. The stock must remain in $J=[l,h]$, $l<h$. Harvest a fraction $u\in[0,1]$ of output, so $d=uP(x)$. Continuous functions $f(x,u)$ and $Y(x,u)$ give the drift $\dot x$ and the food flow. The second argument of $f$ here is the fraction harvested. Assume $f$ is uniformly Lipschitz in $x$ and $f(x,0)>0>f(x,1)$ on $J$. Motion in either direction is possible. Measurable controls are allowed, with no switching costs or delays. The initial state is arbitrary in $J$.
+\paragraph{Numerical checks}
+We integrated the pairwise imitation flows for the original family shares and accumulated consumption directly. With the two profiles in Table~\ref{tab:villages} and $x_0=0.4$, the gap at $T=900$ was $0.840854704$ to nine decimal places for each of the two groves and for $h(x)=0.6+0.2\cos(3x)$ and $h(x)=0.1+0.75x$. In a separate check with 32 draws of parameters and initial shares over five schedules, the largest absolute discrepancy between direct integration and the finite-horizon identity in Appendix B was below $3\times10^{-12}$ at the sampled times. These calculations check the implementation. The limiting argument rests on convergence.
 
-\minor{Theorem 3. A sharp upper bound.}
+For the two speeds in Table~\ref{tab:villages}, the change in the stock term equals
+\[
+ (v-1)\int_{x_0}^{\Xh}\left(\frac{1}{u(1-u)}-\frac1u\right)du
+ =(v-1)\ln\frac{1-x_0}{1-\Xh}.
+\]
+It vanishes at $x_0=\Xh$ even if the subsequent paths differ.
+
+\section{A consumption bound for nonlinear harvesting}
+For related work on averaged constraints and relaxed controls see \citet{r10,r11}. Drop the assumption that the effect of harvest is proportional to the amount taken. The stock must remain in $J=[l,h]$, $l<h$. Harvest a fraction $u\in[0,1]$ of output, so $d=uP(x)$. Continuous functions $f(x,u)$ and $Y(x,u)$ give the drift $\dot x$ and the food flow. The second argument of $f$ here is the fraction harvested. Assume $f$ is uniformly Lipschitz in $x$ and $f(x,0)>0>f(x,1)$ on $J$. Motion in either direction is possible. Measurable controls are allowed, with no switching costs or delays. The initial state is arbitrary in $J$. The supremum below is over measurable controls whose paths remain in $J$.
+
+\begin{proposition}[A sharp upper bound]\label{th:bound}
 The supremum of long-run average consumption can be found by combining two harvest regimes at a single stock so that their mean drift is zero. More precisely, writing $f_i=f(x,u_i)$ and $Y_i=Y(x,u_i)$,
 \[
  \sup_{u(\cdot)}\limsup_{T\to\infty}\frac1T\int_0^T Y(x(t),u(t))\,dt
@@ -110,20 +111,84 @@ The supremum of long-run average consumption can be found by combining two harve
  \max_{\substack{x\in J,\ u_1,u_2,\theta\in[0,1]\\ \theta f_1+(1-\theta)f_2=0}}
        [\theta Y_1+(1-\theta)Y_2]=:M .
 \]
+\end{proposition}
 The feasible set on the right is compact. A smooth change of stock variable with positive derivative leaves the formula unchanged, since both drifts at a given point acquire the same factor.
 
-\minor{Proof of the upper bound.}
+\paragraph{Proof of the upper bound}
 At each $x$ there is a number $p$ such that $Y+p f\le M$ for every $u$. For $f=0$ this follows from the definition of $M$. The other regimes require
 \[
  \sup_{f<0}\frac{Y-M}{-f}\;\le\; p\;\le\;\inf_{f>0}\frac{M-Y}{f}.
 \]
 Every lower bound is at most every upper bound. Otherwise a zero-drift mixture of the corresponding pair would yield more than $M$. Controls 0 and 1 supply a finite bound on each side. For any $\varepsilon>0$, uniform continuity makes the chosen $p$ valid in a neighborhood of $x$ with bound $M+\varepsilon$. Take a finite subcover and average the chosen numbers with continuous weights proportional to the distances to the complements of the neighborhoods in $J$ (use weight 1 for $J$ itself before normalization). The resulting $p(x)$ is continuous. Its antiderivative $V$ is bounded on $J$. Integrate $Y+\dot V\le M+\varepsilon$, divide by $T$, let $T$ tend to infinity, and then let $\varepsilon$ tend to zero.
 
-\minor{Attainability in the limit.}
+\paragraph{Attainability in the limit}
 We can reach the desired point in finite time using $u=0$ or 1. If a single zero-drift regime is optimal, stay there. Otherwise, relabel so $f_1>0>f_2$. On a short interval of length $b$ adjacent to this point, move up under $u_1$ and return under $u_2$. The durations are $b/f_1+o(b)$ and $b/|f_2|+o(b)$. The share of time in the first regime tends to $\theta=|f_2|/(f_1+|f_2|)$. Repeating the cycle yields an average arbitrarily close to $M$. At a boundary, take the interval inside $J$.\qedmark
 
-\minor{Corollary.}
+\paragraph{Corollary}
 Let $Y=d$ and suppose $f$ is strictly decreasing and concave in the harvest fraction at each $x$. For a zero-drift mixture, Jensen's inequality gives $f(x,\overline u)\ge0$. Thus the mean fraction cannot exceed the stationary fraction. With strict convexity instead, mixing the extreme regimes yields strictly more than the stationary harvest at the same stock if $P>0$.
 
-\minor{Example.}
+\paragraph{Example}
 For $P=x$, $\dot x=(1-x)(x-d)^2-rx$, $J=[1/3,2/3]$, and $r=3/16$, the stationary harvest is $x-\sqrt{rx/(1-x)}$. Since $(x-d)^2\le x(x-d)$, a zero-drift mixture at fixed $x$ satisfies $\overline d\le x-r/(1-x)$. Mixing $d=0$ and $d=x$ attains equality. The first maximum occurs at $4x(1-x)^3=r$ (the left side decreases on $J$), the second at $x=1-\sqrt r$. The maxima are approximately $0.07151$ and $0.13397$, respectively. The latter is approached as cycle amplitude tends to zero. Switching is costless here.
+
+
+\section{Proof of Theorem~\ref{th:floor} and the role of imitation}
+Write $U=\min\{u,S(c)\}$. Recall that $G(e)=w+(x_s(e)-w)e$ for $e<1-r$. The argument uses the stock potential from Appendix B, a form of the dissipativity approach to long-run optimality \citep{faulwasser}.
+\begin{proof}
+The drift decreases with $E$. By scalar comparison the greatest stock trajectory uses $E=\ell$. If $\ell>S(c)$ it converges to a point below $c$, possibly zero. Otherwise the constant policy $\ell$ has nonnegative drift at $c$, which proves feasibility. Every constant $e\in[\ell,U]$ has equilibrium $x_s(e)\ge c$ and approaches it monotonically from $x_0$. In particular $e_c$ achieves $G(e_c)$ in the long run.
+
+
+For the upper bound, define
+\[
+ \Delta(x)=\frac{(x-\Xh)^2}{1-x},\qquad
+ \Phi_h(x)=\int_w^x\frac{z-w}{h(z)z(1-z)}\,dz\ge0 .
+\]
+The first identity of Appendix B, which holds for any measurable effort, gives
+\[
+ \Yh-\frac1T\int_0^T Y(t)\,dt
+ \ge \frac1T\int_0^T \Delta(x(t))\,dt-\frac{\Phi_h(x_0)}{T}.
+\]
+The function $\Delta$ decreases below $\Xh$ and increases above it. If $e_c=\Eh$, nonnegativity suffices. If $e_c>\Eh$, then $e_c=\ell$, so comparison with constant effort $\ell$ gives $\limsup x(t)\le x_s(\ell)<\Xh$. If $e_c<\Eh$, either $e_c=u$ and $\liminf x(t)\ge x_s(u)>\Xh$, or $e_c=S(c)$ and $x(t)\ge c=x_s(e_c)>\Xh$. Thus in each case $\liminf \Delta(x(t))\ge \Delta(x_s(e_c))$. Evaluating the identity at a stationary stock gives
+\[
+ \Delta(x_s(e))=\Yh-G(e)=\frac{[q(1-e)-r]^2}{r(1-e)}
+                  =\frac{(1-w)(e-\Eh)^2}{1-e}.
+\]
+The same comparison works without a floor whenever $\ell<1-r$, since the projected effort remains below $1-r$. If $\ell\ge1-r$, comparison with $\ell$ implies $x(t)\to0$, and $Y(t)\le w(1-\ell)+x(t)$. Constant effort $\ell$ attains this limit.
+\end{proof}
+
+\paragraph{Implication for imitation}
+Without a floor, suppose $\ell>\Eh$ and retain the imitation rule (6) with $a=w/\Xh$ on the surviving support. Eventually $x$ stays strictly below $\Xh$ by comparison with $\ell$. Write $p_\ell$ for the share on the least intensive schedule. Each ratio $p_i/p_\ell$ for $e_i>\ell$ then decays exponentially since its log derivative is $ba(e_i-\ell)(x-\Xh)$. Thus $E\to\ell$. For $\ell<1-r$, comparison with constant efforts $\ell$ and $\ell+\epsilon$ for all sufficiently late times gives $x\to x_s(\ell)$ as $\epsilon\downarrow0$. The depletion case follows directly from comparison. This argument applies to deterministic shares after a loss. A finite stochastic process need not attain the bound.
+
+\paragraph{Capacity versus frequency}
+If $s$ is a cap on the fraction using schedule $0.1$, the smallest feasible mean is $0.1s+0.6(1-s)$. At $c=0.55$, $S(c)=7/12$, so feasibility requires $s\ge(0.6-7/12)/0.5=1/30$. For the optimum it requires $s\ge(0.6-0.5)/0.5=1/5$. Both thresholds are attainable by assigning the remainder to $0.6$. With unrestricted capacity and a binding feasible floor above $\Xh$, substituting $x_s(e_c)=c$ gives the cost in Section~\ref{sec:imp}.
+
+\section{Limits of the adjustment formula}
+Equation (8) rests on two steps. In Appendix B, the instantaneous shortfall is a sum of two time derivatives. Convergence then fixes the terminal values of both terms. The following extensions illustrate how either step can fail. We retain the original benchmark $\Yh$ so that the shortfalls remain comparable.
+
+\paragraph{Time to maturity}
+Two groves with the same mature stock $x_0$ may differ in the number of saplings about to bear fruit. Let $g_t$ be actual recruitment net of deaths minus the drift predicted by (4), in units of mature stock per unit time. Assume that $x(t)$ is absolutely continuous, stays in $(0,1)$ and that (5) and (6) still hold. The calculation in Appendix B gives
+\[
+ L_T=(v-1)\int_{x_0}^{x(T)}\frac{du}{u\,h(u)}
+       +\frac{v}{ba}(D_*-D_T)
+       -(v-1)\int_0^T\frac{g_t}{x(t)h(x(t))}\,dt ,
+\]
+where $D_T$ is the relative entropy of the initial projection $\pi$ defined in Appendix B with respect to the distribution at time $T$. If more trees mature than the instantaneous model implies, holding deaths fixed, then $g_t>0$ and the correction is negative over that interval. Even if both groves converge to the same target, the correction can depend on the entire recruitment history. Equal initial mature stocks no longer guarantee that the biological terms cancel.
+
+\paragraph{Loss of a rare skill}
+Consider a finite number of families with stochastic imitation and no innovation. Let the stock follow (4) continuously with the realized, piecewise constant effort $E(t)$. The last family practicing a schedule may abandon it before anyone copies it if another schedule pays more. Under imitation alone the loss is permanent. In Table~\ref{tab:villages}, losing the schedule $e=0.1$ leaves $E\ge0.6$ forever, whereas $\Eh=0.5$. No distribution over the remaining schedules satisfies the constraint defining $D_*$. The original minimizer assigns positive mass to the lost schedule, so its relative entropy with respect to the surviving population becomes infinite.
+
+The food shortfall itself stays finite at every finite horizon. To see what happens later, observe that (4) with $E\ge0.6$ implies
+\[
+ \limsup_{t\to\infty}x(t)\le 1-\frac{r}{1-0.6}
+ =0.53125<\Xh=0.625 .
+\]
+Indeed, compare the stock after the loss with the solution under constant $E=0.6$ from the same state. The latter converges to $17/32$. The function $(x-\Xh)^2/(1-x)$ decreases on $(0,\Xh)$. Integrating the first identity in Appendix B and using $\Phi_h\ge0$ gives, on these paths,
+\[
+ \liminf_{T\to\infty} L_T/T\ \ge\
+ \frac{(17/32-5/8)^2}{1-17/32}=\frac{3}{160}.
+\]
+Theorem~\ref{th:floor} shows that this lower bound is sharp under free assignment. This bound is conditional on the loss of the schedule. It uses (4) and (5) without imposing the deterministic frequency equation (6). It gives no extinction probability.
+
+\paragraph{Costs of switching regimes}
+Suppose each change of harvest regime costs $k$ units of food per family. For a given path with $N_T$ changes by time $T$, the net shortfall is $L_T+kN_T$. If the gross shortfall follows (8) in the limit and switching eventually stops, the extra term is simply $kN_\infty$. If costs change whom families imitate, (6) must also be reconsidered.
+
+The rapid cycles in Appendix D concern a separate, nonlinear harvest model. Two switches per cycle of duration $\tau$ cost $2k/\tau$ per unit time. For $k>0$ this cost diverges as cycles shrink. Proposition~\ref{th:bound} still bounds net consumption from above, but its cycling argument no longer establishes that the bound is sharp.
