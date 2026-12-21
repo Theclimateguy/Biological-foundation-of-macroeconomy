@@ -1,0 +1,58 @@
+{
+  "table2": [
+    {
+      "low": 0.1,
+      "high": 0.9,
+      "floor": 0,
+      "optimum": {
+        "effort": 0.5,
+        "stock": 0.625,
+        "food": 0.4375,
+        "loss": 0.0
+      }
+    },
+    {
+      "low": 0.6,
+      "high": 0.9,
+      "floor": 0,
+      "optimum": {
+        "effort": 0.6,
+        "stock": 0.53125,
+        "food": 0.41874999999999996,
+        "loss": 0.01874999999999999
+      }
+    },
+    {
+      "low": 0.1,
+      "high": 0.9,
+      "floor": 0.55,
+      "optimum": {
+        "effort": 0.5,
+        "stock": 0.625,
+        "food": 0.4375,
+        "loss": 0.0
+      }
+    },
+    {
+      "low": 0.6,
+      "high": 0.9,
+      "floor": 0.55,
+      "optimum": null
+    },
+    {
+      "low": 0.1,
+      "high": 0.9,
+      "floor": 0.7,
+      "optimum": {
+        "effort": 0.3750000000000001,
+        "stock": 0.7,
+        "food": 0.41875000000000007,
+        "loss": 0.01874999999999997
+      }
+    }
+  ],
+  "food_loss_fraction": 0.04285714285714293,
+  "stock_loss_fraction": 0.15000000000000002,
+  "capacity_for_floor": 0.03333333333333344,
+  "capacity_for_optimum": 0.19999999999999996
+}

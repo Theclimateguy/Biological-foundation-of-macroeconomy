@@ -1,4 +1,48 @@
-\section{From individual events to accumulation}
+\small
+\setlength{\parskip}{1pt}
+\setcounter{table}{0}
+\renewcommand{\thetable}{\Alph{section}\arabic{table}}
+\renewcommand{\theequation}{\arabic{equation}}
+\renewcommand{\theHtable}{\Alph{section}\arabic{table}}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+
+\section{Measuring natural capital}\label{app:measure}
+\paragraph{Stock accounting}
+Let $x$ denote mature trees per unit area, $P(x)$ the flow of nuts, $A(x)$ the probability that an undisturbed nut becomes a mature tree, and $B(x)$ the flow of tree deaths. Each nut contains one seed. Initially we ignore maturation delays. If species $j$ removes $d_j$ nuts per unit time and each removed nut has probability $a_j(x)$ of producing a tree locally, then for $d=\sum_jd_j\le P$,
+\begin{equation}
+ \dot x=A(P-d)+\sum_j a_jd_j-B=AP-B-\sum_j(A-a_j)d_j .
+\end{equation}
+Assume these probabilities are independent of the amount harvested. A transfer of harvest $\Delta$ from species $k$ to $j$ changes recruitment by $(a_j-a_k)\Delta$. With unrestricted reallocation and $P>0$, total harvest suffices exactly when the $a_j$ coincide. We take $a_j=0$ henceforth. Figure~\ref{fig:1} connects this accounting to household decisions. The large-population argument follows below.
+
+Assume $P,A,B$ are positive and continuously differentiable on an open interval. The flow of nuts needed to replace deaths is $R$. When the surplus $H$ is nonnegative, harvesting it maintains the stock.
+\begin{equation}
+ R=B/A,\qquad H=P-R,\qquad \dot x=A(x)[H(x)-d].
+\end{equation}
+A standard change of variable \citep{r2} measures trees in seed equivalents and gives $Z(x)=\int_{x_{\rm ref}}^x du/A(u)$ and $\dot Z=H-d$. Requiring the coefficient of harvest to equal $-1$ fixes $Z$ up to an additive constant. More generally, an increasing $C^1$ coordinate with positive derivative can give $\dot Z=G(Z)-d$ for every harvest exactly when the drift is affine in $d$ with continuous negative slope.
+
+Can we also retain measured gross output? For a given $\delta>0$, seek $K=\phi(x)$ satisfying, for all $0\le d\le P(x)$,
+\begin{equation}
+ \dot K=F(K)-d-\delta K,\qquad F(\phi(x))=P(x).
+\end{equation}
+\begin{theorem}[Constant depreciation]\label{th:capital}
+Such a $C^1$ measure with $\phi'>0$ exists if and only if
+\[
+ \lambda(x):=A(x)\frac{d}{dx}\left(\frac{B(x)}{A(x)}\right)\equiv\delta .
+\]
+\end{theorem}
+\begin{proof}
+Comparing two harvests at the same stock gives $\phi'A=1$. Matching the remaining terms gives $\delta\phi=R$. Differentiation yields the test. Conversely, $K=R/\delta$ satisfies (3) under this condition.
+\end{proof}
+Thus $R$ must be affine in $Z$ with slope $\delta$. Under a change of coordinates with positive derivative both drift coefficients acquire the same derivative factor, which cancels in $\lambda=dR/dZ$. Estimating $A=-\Delta\dot x/\Delta d$ requires exogenous variation in harvest at matched densities. Sustainable yields alone cannot identify $\lambda$.
+
+\paragraph{Two groves}
+Normalize $x\in(0,1)$ to the fraction of occupied sites and set $P=x$. With $0<r<1$, consider
+\begin{equation}
+ \dot x=h(x)[(1-x)(x-d)-rx],\qquad h_{\rm I}=1,\quad h_{\rm II}=1-x .
+\end{equation}
+Without harvest, grove I follows the colonization model of \citet{r3}. In grove II the vacancy fraction scales both establishment and mortality. In both, $R=rx/(1-x)$ and $P=R/(r+R)$. Yet $\lambda=rh(x)/(1-x)$ is constant only in grove II (Fig.~\ref{fig:2}). There $K=x/(1-x)$ gives $\dot K=K/(1+K)-d-rK$. In grove I the right side is multiplied by $1+K$. Changing clocks would also rescale consumption and learning.
+
 \paragraph{A large population} Following the jump-process approximation of \citet{r23}, we give a finite-horizon bound for the grove.
 Let the density $x_N$ jump by $\pm1/N$ at rates $N\ell_\pm$. Set $\ell_+=A(P-d)+\sum_j a_jd_j$ and $\ell_-=B$. For the given harvest rules, assume that the process remains within the admissible bounds, $\ell_++\ell_-\le M$, and $f(t,x)=\ell_+-\ell_-$ is uniformly Lipschitz in $x$ with constant $L$. Time dependence is measurable. Then
 \[
@@ -9,13 +53,13 @@ is a martingale. Its predictable quadratic variation up to $T$ is at most $MT/N$
  \mathbb E\sup_{t\le T}|x_N(t)-x(t)|^2
  \le 2e^{2LT}\bigl(\mathbb E|x_N(0)-x(0)|^2+4MT/N\bigr).
 \]
-If the initial states converge in mean square, we obtain convergence on every fixed time interval. This finite-horizon approximation does not justify exchanging the large-population and long-time limits. In a finite population this argument does not rule out the chance disappearance of a species or a skill.
+If the initial states converge in mean square, we obtain convergence on every fixed time interval. This finite-horizon approximation does not justify exchanging the large-population and long-time limits. In a finite population this argument does not rule out the chance disappearance of a species or a routine.
 
 \paragraph{A constant depreciation rate}
 Let $B=\mu x$, $\mu>0$. Then $\lambda=\mu(1-xA'/A)$. On $(0,l)$, the requirement $\lambda=\delta$ is equivalent to $A=Cx^{1-\delta/\mu}$. If $0<A(0+)<\infty$, only constant $A$ and $\delta=\mu$ remain possible. In grove I these conditions are incompatible with a declining probability of establishment. In grove II the mortality rate also declines.
 
 \paragraph{Choice of clock}
-Let $d\tau=s(x)\,dt$, $s>0$. Requiring $dK/d\tau=P-d-\delta K$ with the numerical values of the flows unchanged gives $\phi'A=s$, $\phi'B=s\delta\phi$, hence $K=R/\delta$ and $s=\lambda/\delta$. This representation exists precisely when $R'>0$. If the change to $\tau$ preserves physical quantities of food, the right-hand side must instead be $(P-d)/s-\delta K$. Then $\phi'=1/A$ and $s=R/(\delta K)$ for $K>0$. In particular, the calendar-time measure for grove I with origin at $x=0$ is $Z=-\ln(1-x)$.
+Let $d\tau=s(x)\,dt$, $s>0$. Requiring $dK/d\tau=P-d-\delta K$ with the numerical values of the flows unchanged gives $\phi'A=s$, $\phi'B=s\delta\phi$, hence $K=R/\delta$ and $s=\lambda/\delta$. This representation exists precisely when $R'>0$. If the change to $\tau$ preserves physical quantities of food, the right-hand side must be $(P-d)/s-\delta K$. Then $\phi'=1/A$ and $s=R/(\delta K)$ for $K>0$. In particular, the calendar-time measure for grove I with origin at $x=0$ is $Z=-\ln(1-x)$.
 
 \paragraph{A heterogeneous stock}
 For $\dot z=b_0(z)-\sum_jg_j(z)d_j$ and given $P(z)=F(K(z))$, the chain rule gives the following necessary and sufficient conditions under independent removals,
@@ -25,7 +69,46 @@ For $\dot z=b_0(z)-\sum_jg_j(z)d_j$ and given $P(z)=F(K(z))$, the chain rule giv
 \]
 If output depends only on mature trees and $F$ is strictly increasing, the number of mature trees determines $K$. A harvest affecting only seedlings gives $\nabla K\cdot g_j=0$. A single stock of this kind cannot suffice.
 
-\section{Attainability and the cost of adjustment}
+\section{Imitation and cumulative shortfall}\label{app:loss}
+\paragraph{Payoffs and learning}
+A household gathers $x$ units of food per day in the grove or catches $w$ on the river. Fish availability and land per household are fixed. Schedule $i$ allocates a fraction $e_i$ of the day to gathering. With population shares $p_i$, mean effort is $E=\sum_i p_i e_i$ and $d=xE$. The baseline uses full-day schedules. Appendix E relaxes this restriction.
+
+Each household keeps its fish and a fraction $a$ of its nuts. The remainder is shared equally. Individual and mean consumption are
+\begin{equation}
+ c_i=w(1-e_i)+axe_i+(1-a)xE,\qquad Y=w+(x-w)E .
+\end{equation}
+Households are infinitesimal. A household copies a randomly encountered neighbor at rate $b>0$ times the positive consumption advantage. Netting opposite flows gives
+\begin{equation}
+ \dot p_i=bp_i(e_i-E)(ax-w),\qquad \dot E=b\,\operatorname{Var}_p(e)(ax-w).
+\end{equation}
+Sharing cancels from $Y$ at fixed effort but changes incentives. When $ax<w<x$, gathering feeds the village better while fishing feeds the individual better.
+
+At constant effort $0\le E<1-r$, (4) converges to $x_s(E)=1-r/(1-E)$ from every interior stock. For $E\ge1-r$ the stock tends to zero. With $0<w<1-r$, maximizing $G(E)=w(1-E)+Q(E)$, where $Q(E)=E x_s(E)$, gives
+\begin{equation}
+ q=\sqrt{r(1-w)},\quad \Xh=1-q,\quad \Eh=1-r/q,\quad \Yh=1+r-2q .
+\end{equation}
+The bound below also covers time-varying effort. For schedules to coexist there, set $a=w/\Xh=\Eh Q'(\Eh)/Q(\Eh)$. This applies the cooperative allocation principle of \citet{r6} to sustainable output. We assume compliance. For $w=1/4$ and $r=3/16$, the nut harvest alone peaks at $x=1-\sqrt r\simeq0.567$. Including fish raises the optimal stock to $0.625$ and gives $a=2/5$.
+
+\paragraph{The adjustment formula}
+Let $L_T=\int_0^T(\Yh-Y(t))\,dt$. Food above the benchmark offsets deficits one for one. Assume $0\le e_1<\dots<e_n\le1$, $p_i^0>0$, $\sum_i p_i^0=1$ and $e_1<\Eh<e_n$. Define the minimum relative entropy needed to reach the target mean by
+\[
+ D_*=\min_{\substack{m_i\ge0,\ \sum m_i=1\\ \sum m_i e_i=\Eh}}
+      \sum_i m_i\ln(m_i/p_i^0),\qquad 0\ln0=0 .
+\]
+\begin{theorem}[Cumulative shortfall]\label{th:loss}
+Under these assumptions let $0<x_0<1$ and let $h$ be positive, bounded above and $C^1$ on $(0,1)$. For $a=w/\Xh$, the coupled system (4)--(6) converges to $(\Xh,\Eh)$ in stock and mean effort. With $v=q/r$,
+\begin{equation}\label{eq:loss}
+ \boxed{\displaystyle L_\infty=
+ \underbrace{(v-1)\int_{x_0}^{\Xh}\frac{du}{u\,h(u)}}_{\text{initial stock}}
+ +\underbrace{\frac{v}{ba}D_*}_{\text{initial schedules}} .}
+\end{equation}
+\end{theorem}
+In the main text $L_{\rm stock}$ denotes the first term in \eqref{eq:loss}, and $\kappa=v/(ba)$. The stock term is negative when $x_0>\Xh$. The schedule term is nonnegative. If only initial shares differ between communities, a common change in $h$ cancels from the difference in signed infinite-horizon losses. It can still change both paths. A probability interpretation of establishment also requires $h(x)(1-x)\le1$.
+
+Let $\pi$ be the minimizing information projection \citep{r21,r7} and set $D_t=D(\pi\Vert p(t))$. At the current stock and transfer, the advantage of the mixture $\pi$ over actual consumption is $(\Eh-E)(ax-w)=-\dot D_t/b$. The comparison with a fixed mixture along the same payoff path is standard \citep{r33,mabrok,r8}. The argument below proves convergence to $\pi$ and converts this comparison to the sustainable benchmark in (8).
+
+\paragraph{Optimality and proof of Theorem~\ref{th:loss}}
+
 Assume the conditions of Theorem~\ref{th:loss}. For $0\le E\le1$ the path stays in $(0,1)$. At the lower boundary this follows from boundedness of $\dot x/x$, and at the upper boundary from $\dot x<0$ for $x>1-r$. For any measurable $E$, define
 \[
  \Phi_h(x)=\int_w^x\frac{u-w}{h(u)u(1-u)}\,du\ge0 .
@@ -62,8 +145,35 @@ Using $1-w=vq$ and $1-\Eh=1/v$ and expanding gives
 \]
 For finite $T$, replace the upper limit of integration in (8) by $x(T)$ and $D_*$ by $D_*-D_T$. Taking the limit proves the theorem.\qedmark
 
+\section{Separation and diffusion of a rare routine}\label{app:sep}
+\subsection{The test for separation}
+Replace the return $x$ in (5)--(6) by $P(x)$ and put $d=P(x)E$. For positive continuous $P,A,B$ on an open interval let $S=H/P$ and $m=AP$. Then
+\[
+ \dot x=m(x)[S(x)-E],\qquad Y=w+(P(x)-w)E.
+\]
+Where feasible, $S$ is the effort that holds the stock constant. Take a target $x_*$ with $X=P(x_*)>w>0$, $e=S(x_*)\in(e_1,e_n)$, $a=w/X$, and $Y_*=w+(X-w)e$. For any fixed positive mixture $\pi$ of mean $e$, (6) gives $\dot D_t=ba(E-e)(P-X)$.
 
-\section{Separation, rarity and checks}
+\begin{theorem}[Separation criterion]\label{th:sep}
+For a given constant $\gamma$, an identity
+\[
+ Y_*-Y=\frac{d}{dt}W(x(t))-\frac{\gamma}{ba}\dot D_t
+\]
+holds at every interior state for some $C^1$ function $W$ if and only if
+\begin{equation}\label{eq:criterion}
+ [P-w-\gamma(P-X)](e-S)=e(P-X)
+\end{equation}
+throughout the stock interval.
+\end{theorem}
+\begin{proof}
+At any fixed stock the interior mixtures span $e_1<E<e_n$. Matching coefficients of $E$ forces $mW'=C_\gamma:=P-w-\gamma(P-X)$. Integrating $W'=C_\gamma/m$ leaves the residual
+\[
+ Y_*-Y-\dot W+\frac{\gamma}{ba}\dot D_t=C_\gamma(e-S)-e(P-X).
+\]
+It vanishes exactly under \eqref{eq:criterion}.
+\end{proof}
+
+Condition~\eqref{eq:criterion} is pointwise. Equality of two path integrals need not imply it, and a limiting formula also needs convergence. Since $e>0$, a zero of $C_\gamma$ would imply $P=X$, where $C_\gamma=X-w>0$. Thus $C_\gamma>0$ throughout the interval and $S=e-e(P-X)/C_\gamma$. In (4), $\gamma=v$ gives $C_\gamma=(v-1)(1-x)$. The perturbation below shows why matching a stationary optimum and its first derivative is insufficient.
+
 \paragraph{A fixed comparison mixture}
 For any fixed positive $\pi$ of mean $e$, differentiation of $D_t$ gives
 \[
@@ -72,6 +182,19 @@ For any fixed positive $\pi$ of mean $e$, differentiation of $D_t$ gives
 \]
 The right side of the second identity is the same for all such mixtures, since the log ratios are affine in $e_i$. Only the projection in Appendix B has $D_T\to0$ for the dynamics of Theorem~\ref{th:loss}. In Theorem~\ref{th:sep}, taking $\gamma=0$ leaves the residual $Y_*-[w+(P-w)S]$, the stationary consumption gap where $S$ is feasible.
 
+\begin{corollary}[Stationary consumption and the learning term]\label{cor:sep}
+Under (9), wherever $S$ is feasible, stationary consumption $Y_s=w+(P-w)S$ satisfies
+\[
+ Y_*-Y_s(x)=\frac{e\gamma[P(x)-X]^2}{C_\gamma(x)}.
+\]
+For nonconstant $P$, suppose instead that $Y_*-Y=\dot W-\dot V$ at every interior state, with $C^1$ functions $W(x),V(p)$ and a local minimum of $V$ at an interior mixture of mean $e$. Then $\dot V=\gamma\dot D_t/(ba)$ for some constant $\gamma\ge0$, and (9) follows.
+\end{corollary}
+A positive coefficient makes the target a stationary maximum, a negative one a minimum. At zero all feasible stationary values coincide. The converse identifies a derivative. The potential itself need not be unique.
+
+\noindent\textit{Proof.} Substitute $S=e-e(P-X)/C_\gamma$ into $Y_s$ and use $P-w-C_\gamma=\gamma(P-X)$. If $\gamma\ne0$, equality requires $P=X$, which need not select a unique stock. For example, let $P=x$, $A=1$, $B=x(1-S)$, $X=5/8$, $w=1/4$, $e=1/2$ and $\gamma=-1$. On $0.55<x<0.71$ this formula gives $0<S<1$. With schedules $0$ and $1$, (9) holds but $Y_s(0.70)=0.442857\ldots>Y_*=0.4375$.
+
+For the converse define the tangent vector $F_i(p)=p_i(e_i-E)$ and write $\mathcal LV=dV_p[F(p)]$. Equation (6) with return $P$ gives $\dot V=ba(P-X)\mathcal LV$. At any fixed stock with $P\ne X$, the identity forces $\mathcal LV$ to be affine in $E$ for every interior mixture, because both $\dot W$ and $Y_*-Y$ are. At the assumed minimum $\mathcal LV=0$. Thus $\mathcal LV=\beta(E-e)$ for a constant $\beta$. Along $dp/dz=F(p)$ through this minimum, $dE/dz=\operatorname{Var}_p(e)>0$. The derivative $dV/dz=\beta(E-e)$ then requires $\beta\ge0$. Since $\mathcal LD=E-e$, $V-\beta D$ is constant on each such orbit. Taking $\gamma=ba\beta$ proves the assertion by Theorem~\ref{th:sep}. Conversely, a nonnegative multiplier permits $V=\gamma D/(ba)$, minimized at $\pi$. This argument leaves the value of a first integral undetermined.\qedmark
+
 \paragraph{A perturbation that breaks the identity}
 For $P=x$, change the stationary labor share locally to
 \[
@@ -79,13 +202,65 @@ For $P=x$, change the stationary labor share locally to
 \]
 On a sufficiently small interval around $\Xh$ this share lies strictly between zero and one. Both its value and its slope at $\Xh$ are unchanged. For sufficiently small $|\eta|$ the stationary consumption flow $w+(x-w)S_\eta(x)$ still has a strict local maximum there, since its second derivative at the target is $-2r(1-w)/q^3+2\eta(\Xh-w)$. Yet for every $\eta\ne0$ the numerator of $S_\eta$ over $1-x$ is cubic and does not vanish at $x=1$. It cannot represent a fractional linear function on any open interval. Thus preserving the target and its first-order condition does not suffice for the stock and entropy identity.
 
+\subsection{Survival, waiting time and cumulative cost}
+Return to (4)--(6) with the parameters and regularity conditions of Theorem~\ref{th:loss}. For a restricted set we impose positive initial shares only on its surviving schedules and drop the requirement that they span $\Eh$.
+
+\begin{corollary}[Imitation on the surviving schedules]\label{cor:imit}
+Without a floor, let $a=w/\Xh$ and let $\ell>\Eh$ be the least effort still practiced. Under (6), $E\to\ell$ and consumption converges to the managerial bound in Theorem~\ref{th:floor} below. This limit is $G(\ell)$ for $\ell<1-r$ and $w(1-\ell)$ otherwise.
+\end{corollary}
+
+\noindent\textit{Proof.} Eventually $x$ stays strictly below $\Xh$ by comparison with $\ell$. Write $p_\ell$ for the share on the least intensive schedule. Each ratio $p_i/p_\ell$ for $e_i>\ell$ then decays exponentially since its log derivative is $ba(e_i-\ell)(x-\Xh)$. Thus $E\to\ell$. For $\ell<1-r$, comparison with constant efforts $\ell$ and $\ell+\epsilon$ for all sufficiently late times gives $x\to x_s(\ell)$ as $\epsilon\downarrow0$. The depletion case follows directly from comparison. The argument applies to deterministic shares after a loss. A finite stochastic process need not attain the bound.\qedmark
+
+Keep $a=w/\Xh$ and suppose $e_1<\Eh<\ell=e_2<1-r$. With the first routine absent, define the limiting stock $x_b=x_s(\ell)$ and daily loss $\Delta_b=\Yh-G(\ell)$. The growth rate of the first routine when rare at this state is $g=ba(\ell-e_1)(\Xh-x_b)>0$. The smallest share on $e_1$ compatible with $\Eh$ is $\alpha=(\ell-\Eh)/(\ell-e_1)$.
+
+\begin{corollary}[Time and cost of diffusion]\label{cor:time}
+With the assumptions of Theorem~\ref{th:loss}, fix $x_0<\Xh$ and let $p_1^0=\varepsilon\downarrow0$. Keep the parameters fixed. Assume the remaining shares converge to positive limits with limiting mean below $1-r$. For fixed $0<\delta<\alpha$, let $\tau_\delta$ be the first time $p_1=\delta$. Then
+\[
+ \tau_\delta=g^{-1}\ln(1/\varepsilon)+O(1),\qquad
+ L_\infty=L_{\tau_\delta}+O(1)=\Delta_b\tau_\delta+O(1).
+\]
+Writing $\bar L_T(\varepsilon)=L_T(\varepsilon)/T$, we have
+\[
+ \lim_{\varepsilon\downarrow0}\lim_{T\to\infty}\bar L_T(\varepsilon)=0,\qquad
+ \lim_{T\to\infty}\lim_{\varepsilon\downarrow0}\bar L_T(\varepsilon)=\Delta_b.
+\]
+\end{corollary}
+
+\noindent\textit{Proof.} Hold the schedules, parameters and $h$ fixed. For all sufficiently small $\varepsilon$, $E(0)\le M<1-r$ with a common $M$. Until $\tau_\delta$,
+\[
+ E\ge m_\delta:=\ell-(\ell-e_1)\delta>\Eh,\qquad
+ x\le\max\{x_0,x_s(m_\delta)\}<\Xh
+\]
+by scalar comparison. Hence $E$ decreases by (6) and $x\ge\min\{x_0,x_s(M)\}>0$. These bounds put $x$ in a common compact subinterval of $(0,\Xh)$. In particular $d\ln p_1/dt=ba(E-e_1)(\Xh-x)\ge k_\delta>0$. The hitting time is finite and $\int_0^{\tau_\delta}p_1\,dt\le\delta/k_\delta$. For $j>2$, the log derivative of $p_j/p_2$ is $ba(e_j-\ell)(x-\Xh)$, uniformly negative. The initial ratios are bounded. Since $p_2\le1$, the integrated mass of these types up to $\tau_\delta$ is bounded too. Therefore
+\[
+ \int_0^{\tau_\delta}|E-\ell|\,dt=O(1).
+\]
+Writing $y=x-x_b$, we have
+\[
+ \dot y=-(1-\ell)h(x)x\,y-h(x)x(1-x)(E-\ell).
+\]
+On the common compact interval, $\frac{d}{dt}|y|\le-k|y|+K|E-\ell|$ almost everywhere for constants $k,K>0$. Integration gives $\int_0^{\tau_\delta}|y|\,dt=O(1)$. Both the growth rate of $\ln p_1$ and the daily shortfall are Lipschitz in $(x,E)$ there. Replacing these variables by $(x_b,\ell)$ inside each integral incurs only a bounded error. Consequently
+\[
+ \ln(\delta/\varepsilon)=g\tau_\delta+O(1),\qquad
+ L_{\tau_\delta}=\Delta_b\tau_\delta+O(1).
+\]
+Every target mixture assigns at least $\alpha$ to $e_1$. The entropy bound $-\sum m_i\ln m_i\le\ln n$ gives $D_*\ge\alpha\ln(1/\varepsilon)-\ln n$. The mixture $(\alpha,1-\alpha,0,\ldots,0)$ gives the matching upper bound up to $O(1)$ because $p_2^0$ stays bounded away from zero. By (7) and (10),
+\[
+ \frac{\Delta_b}{g}=\frac{\Xh-x_b}{ba(\ell-e_1)(1-x_b)}
+ =\frac{v\alpha}{ba}.
+\]
+Equation (8) now gives $L_\infty-L_{\tau_\delta}=O(1)$ for the signed integral. The constants may depend on $h$ and $\delta$.
+
+\subsection{Numerical examples and robustness}
+Tables~\ref{tab:villages} and~\ref{tab:floor} use $w=1/4$, $r=3/16$, $b=4$ and $a=2/5$. The available gathering fractions before removal are $0.1,0.6,0.7,0.9$. Figure~\ref{fig:3} starts from the shares of A at $x_0=0.4$. In Table~\ref{tab:sharing} only $a$ varies across rows.
+
 \paragraph{Moments and rarity}
 In the order of the schedules in Table~\ref{tab:villages}, set
 \[
  p^0=(0,\ 0.426,\ 0.160,\ 0.414)+\varepsilon(1,-16,20,-5),
  \quad 0<\varepsilon<0.026625 .
 \]
-The perturbation is orthogonal to $\mathbf 1,(e_i),(e_i^2)$. The initial first and second raw moments are $0.7402$ and $0.5671$. Any distribution with mean $1/2$ gives the first type weight at least $1/5$, so $D_*\ge\tfrac15\ln(1/\varepsilon)-\ln4$. The distribution $(1/5,4/5,0,0)$ gives an upper bound with the same leading term. Since $v/(ba)=5/4$, (8) yields the claim in Section~\ref{sec:rare}. We take $T\to\infty$ first, then $\varepsilon\downarrow0$.
+This gives A at $\varepsilon=0.001$ and B at $\varepsilon=0.021$. The perturbation is orthogonal to $\mathbf 1,(e_i),(e_i^2)$. The initial first and second raw moments are $0.7402$ and $0.5671$. Any distribution with mean $1/2$ gives the first type weight at least $1/5$, so $D_*\ge\tfrac15\ln(1/\varepsilon)-\ln4$. The distribution $(1/5,4/5,0,0)$ gives an upper bound with the same leading term. Since $v/(ba)=5/4$, (8) gives $L_\infty=\tfrac14\ln(1/\varepsilon)+O(1)$. Equivalently, $g=3/40$ and $\Delta_b=3/160$ in Corollary~\ref{cor:time}. We take $T\to\infty$ first, then $\varepsilon\downarrow0$.
 
 \paragraph{Bounded losses}
 Fix $x_0,h,r,w,b$. Let linear equalities on the simplex define the feasible initial distributions, including at least one strictly positive distribution. Let $\rho$ be the smaller of the minimum masses on $e_i\le\Eh$ and $e_i\ge\Eh$, allowing boundary distributions. If $\rho>0$, some weight on each side is at least $\rho/n$. Mixing the two schedules to attain the target gives $D_*\le\ln(n/\rho)$. If one side can have zero mass, approach that distribution by strictly positive mixtures. Every target distribution assigns that side a mass bounded away from zero, since the finitely many schedules on the other side lie strictly beyond the target. The lower bound argument above gives $D_*\to\infty$. Hence $\rho>0$ is necessary and sufficient for losses to be bounded over positive feasible distributions.
@@ -99,6 +274,24 @@ For the two speeds in Table~\ref{tab:villages}, the change in the stock term equ
  =(v-1)\ln\frac{1-x_0}{1-\Xh}.
 \]
 It vanishes at $x_0=\Xh$ even if the subsequent paths differ.
+
+\paragraph{Time horizon and the accounting of deficits}
+Write $d_t=\Yh-Y(t)$ and compare A minus B, at $x_0=0.4$. Table~\ref{tab:timing} separates truncation of the signed integral from changes in its definition. The last two rows use a common horizon of 600 model days. The discount rate is illustrative. A change of sign on day five is numerically small. It precludes ranking the communities at every date by (8).
+\begin{table}[htbp]
+\caption{Difference in cumulative shortfalls per household, A minus B}\label{tab:timing}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Measure & Grove I & Grove II\\\midrule
+$L_5$ & 0.000974 & $-0.000389$\\
+$L_{20}$ & 0.349312 & 0.149150\\
+$L_{60}$ & 0.835046 & 0.895667\\
+$L_\infty$ from (8) & 0.840855 & 0.840855\\
+$\int_0^{600}\max\{d_t,0\}\,dt$ & 0.823232 & 0.725992\\
+$\int_0^{600}\exp(-0.05t)d_t\,dt$ & 0.288219 & 0.198322\\
+\bottomrule
+\end{tabular*}
+\end{table}
+We integrated the original shares and used separate quadrature with breakpoints at changes in the sign of $d_t$. Decreasing the maximum step from $0.5$ to $0.25$ and extending the last two integrals from 450 to 600 changed the reported differences by less than $10^{-8}$. For $\delta=0.1$, the first hitting times in grove I are $24.60$ days in A and $6.56$ in B. In grove II, $p_1$ reaches $0.1$ after $23.27$ days in A and $6.73$ in B. These calculations describe a continuum even when initial shares are expressed per thousand.
 
 \section{A consumption bound for nonlinear harvesting}
 For related work on averaged constraints and relaxed controls see \citet{r10,r11}. Drop the assumption that the effect of harvest is proportional to the amount taken. The stock must remain in $J=[l,h]$, $l<h$. Harvest a fraction $u\in[0,1]$ of output, so $d=uP(x)$. Continuous functions $f(x,u)$ and $Y(x,u)$ give the drift $\dot x$ and the food flow. The second argument of $f$ here is the fraction harvested. Assume $f$ is uniformly Lipschitz in $x$ and $f(x,0)>0>f(x,1)$ on $J$. Motion in either direction is possible. Measurable controls are allowed, with no switching costs or delays. The initial state is arbitrary in $J$. The supremum below is over measurable controls whose paths remain in $J$.
@@ -124,17 +317,28 @@ Every lower bound is at most every upper bound. Otherwise a zero-drift mixture o
 \paragraph{Attainability in the limit}
 We can reach the desired point in finite time using $u=0$ or 1. If a single zero-drift regime is optimal, stay there. Otherwise, relabel so $f_1>0>f_2$. On a short interval of length $b$ adjacent to this point, move up under $u_1$ and return under $u_2$. The durations are $b/f_1+o(b)$ and $b/|f_2|+o(b)$. The share of time in the first regime tends to $\theta=|f_2|/(f_1+|f_2|)$. Repeating the cycle yields an average arbitrarily close to $M$. At a boundary, take the interval inside $J$.\qedmark
 
-\paragraph{Corollary}
+\paragraph{Curvature and mixing}
 Let $Y=d$ and suppose $f$ is strictly decreasing and concave in the harvest fraction at each $x$. For a zero-drift mixture, Jensen's inequality gives $f(x,\overline u)\ge0$. Thus the mean fraction cannot exceed the stationary fraction. With strict convexity instead, mixing the extreme regimes yields strictly more than the stationary harvest at the same stock if $P>0$.
 
 \paragraph{Example}
 For $P=x$, $\dot x=(1-x)(x-d)^2-rx$, $J=[1/3,2/3]$, and $r=3/16$, the stationary harvest is $x-\sqrt{rx/(1-x)}$. Since $(x-d)^2\le x(x-d)$, a zero-drift mixture at fixed $x$ satisfies $\overline d\le x-r/(1-x)$. Mixing $d=0$ and $d=x$ attains equality. The first maximum occurs at $4x(1-x)^3=r$ (the left side decreases on $J$), the second at $x=1-\sqrt r$. The maxima are approximately $0.07151$ and $0.13397$, respectively. The latter is approached as cycle amplitude tends to zero. Switching is costless here.
 
+\section{Assignment, incentives and recovery}\label{app:floor}
+\subsection{Optimal use of the remaining schedules}
+A manager can assign any surviving schedule immediately and at no cost. Even an arbitrarily small positive share makes a routine available to all in this benchmark. Mixing the two extremes in a continuum permits any measurable $E(t)\in[\ell,u]\subset[0,1]$. This replaces (6) while retaining (4), (5) and the assumptions on $r,w,h$ in Theorem~\ref{th:loss}. We impose $x(t)\ge c$ from $0<c\le x_0<1$. Here $S(c)=1-r/(1-c)$.
 
-\section{Proof of Theorem~\ref{th:floor} and the role of imitation}
-Write $U=\min\{u,S(c)\}$. Recall that $G(e)=w+(x_s(e)-w)e$ for $e<1-r$. The argument uses the stock potential from Appendix B, a form of the dissipativity approach to long-run optimality \citep{faulwasser}.
+\begin{theorem}[The value of feasible schedules]\label{th:floor}
+A policy meeting the stock floor exists exactly when $\ell\le S(c)$. If feasible, let $e_c$ be the closest point to $\Eh$ in $[\ell,\min\{u,S(c)\}]$. Constant effort $e_c$ attains the highest long-run average consumption over all feasible paths, and
+\begin{equation}\label{eq:floor}
+ \sup_E\limsup_{T\to\infty}\frac1T\int_0^T Y(t)\,dt=G(e_c),
+ \qquad \Yh-G(e_c)=\frac{(1-w)(e_c-\Eh)^2}{1-e_c}.
+\end{equation}
+Without a floor, project onto $[\ell,u]$ if $\ell<1-r$. For $\ell\ge1-r$ without a floor the stock tends to zero and the best average is $w(1-\ell)$.
+\end{theorem}
+
+Only constant feasible policies must always satisfy $E\le S(c)$. Above the floor, time-varying effort may temporarily exceed this bound. Write $U=\min\{u,S(c)\}$. Recall that $G(e)=w+(x_s(e)-w)e$ for $e<1-r$. The argument uses the stock potential from Appendix B, a form of the dissipativity approach to long-run optimality \citep{faulwasser}.
 \begin{proof}
-The drift decreases with $E$. By scalar comparison the greatest stock trajectory uses $E=\ell$. If $\ell>S(c)$ it converges to a point below $c$, possibly zero. Otherwise the constant policy $\ell$ has nonnegative drift at $c$, which proves feasibility. Every constant $e\in[\ell,U]$ has equilibrium $x_s(e)\ge c$ and approaches it monotonically from $x_0$. In particular $e_c$ achieves $G(e_c)$ in the long run.
+For measurable $E$, the drift is locally Lipschitz in stock uniformly in effort. Comparison with constant extreme efforts keeps the solution interior on every finite horizon. The drift decreases with $E$. By scalar comparison the greatest stock trajectory uses $E=\ell$. If $\ell>S(c)$ it converges to a point below $c$, possibly zero. Otherwise the constant policy $\ell$ has nonnegative drift at $c$, which proves feasibility. Every constant $e\in[\ell,U]$ has equilibrium $x_s(e)\ge c$ and approaches it monotonically from $x_0$. In particular $e_c$ achieves $G(e_c)$ in the long run.
 
 
 For the upper bound, define
@@ -142,12 +346,18 @@ For the upper bound, define
  \Delta(x)=\frac{(x-\Xh)^2}{1-x},\qquad
  \Phi_h(x)=\int_w^x\frac{z-w}{h(z)z(1-z)}\,dz\ge0 .
 \]
-The first identity of Appendix B, which holds for any measurable effort, gives
+The first identity of Appendix B holds almost everywhere for any measurable effort and gives
 \[
  \Yh-\frac1T\int_0^T Y(t)\,dt
  \ge \frac1T\int_0^T \Delta(x(t))\,dt-\frac{\Phi_h(x_0)}{T}.
 \]
-The function $\Delta$ decreases below $\Xh$ and increases above it. If $e_c=\Eh$, nonnegativity suffices. If $e_c>\Eh$, then $e_c=\ell$, so comparison with constant effort $\ell$ gives $\limsup x(t)\le x_s(\ell)<\Xh$. If $e_c<\Eh$, either $e_c=u$ and $\liminf x(t)\ge x_s(u)>\Xh$, or $e_c=S(c)$ and $x(t)\ge c=x_s(e_c)>\Xh$. Thus in each case $\liminf \Delta(x(t))\ge \Delta(x_s(e_c))$. Evaluating the identity at a stationary stock gives
+The function $\Delta$ decreases below $\Xh$ and increases above it. If $e_c=\Eh$, nonnegativity suffices. If $e_c>\Eh$, then $e_c=\ell$, so comparison with constant effort $\ell$ gives $\limsup x(t)\le x_s(\ell)<\Xh$. If $e_c<\Eh$, either $e_c=u$ and $\liminf x(t)\ge x_s(u)>\Xh$, or $e_c=S(c)$ and $x(t)\ge c=x_s(e_c)>\Xh$. Thus in each case $\liminf \Delta(x(t))\ge \Delta(x_s(e_c))$. Hence, by averaging the eventual lower bound and using $\Phi_h\ge0$,
+\[
+ \liminf_{T\to\infty}\frac{L_T}{T}\ge
+ \liminf_{T\to\infty}\frac1T\int_0^T\Delta(x(t))\,dt
+ \ge\Delta(x_s(e_c)).
+\]
+Evaluating the identity at a stationary stock gives
 \[
  \Delta(x_s(e))=\Yh-G(e)=\frac{[q(1-e)-r]^2}{r(1-e)}
                   =\frac{(1-w)(e-\Eh)^2}{1-e}.
@@ -155,11 +365,59 @@ The function $\Delta$ decreases below $\Xh$ and increases above it. If $e_c=\Eh$
 The same comparison works without a floor whenever $\ell<1-r$, since the projected effort remains below $1-r$. If $\ell\ge1-r$, comparison with $\ell$ implies $x(t)\to0$, and $Y(t)\le w(1-\ell)+x(t)$. Constant effort $\ell$ attains this limit.
 \end{proof}
 
-\paragraph{Implication for imitation}
-Without a floor, suppose $\ell>\Eh$ and retain the imitation rule (6) with $a=w/\Xh$ on the surviving support. Eventually $x$ stays strictly below $\Xh$ by comparison with $\ell$. Write $p_\ell$ for the share on the least intensive schedule. Each ratio $p_i/p_\ell$ for $e_i>\ell$ then decays exponentially since its log derivative is $ba(e_i-\ell)(x-\Xh)$. Thus $E\to\ell$. For $\ell<1-r$, comparison with constant efforts $\ell$ and $\ell+\epsilon$ for all sufficiently late times gives $x\to x_s(\ell)$ as $\epsilon\downarrow0$. The depletion case follows directly from comparison. This argument applies to deterministic shares after a loss. A finite stochastic process need not attain the bound.
+\subsection{Sharing under decentralized imitation}
+Return to (6), with $a$ allowed to vary. Let $Y_f$ and $Y_b$ be the long-run daily flows with all routines and after removing $e_1$, respectively. Assume positive initial shares on the respective supports. As in Appendix C, write $x_b=x_s(\ell)$ with $\ell=e_2$.
+
+\begin{corollary}[Sharing and the sign of the effect]\label{cor:share}
+Without a floor, let $\Eh<\ell=e_2<1-r$, $0<a\le1$, $X_a=w/a\in(0,1)$ and $e_1<S(X_a)<\ell$. Under (6), the stock converges to $X_a$ with all routines and to $x_b<X_a$ after removal. With $X^\dagger=w+(1-w)\ell$,
+\[
+ Y_b-Y_f=\frac{(X_a-x_b)(X_a-X^\dagger)}{1-X_a}.
+\]
+\end{corollary}
+
+\noindent\textit{Proof.} With all routines present, use the exponential representation in Appendix B with $\dot z=ba(x-X_a)$. Take $\pi_a$ to be the projection of the initial shares onto mean $S(X_a)$. This mean is strictly interior. The function
+\[
+ V_a=\int_{X_a}^x\frac{u-X_a}{h(u)u(1-u)}\,du+
+ \frac{D(\pi_a\Vert p)}{ba}
+\]
+has compact sublevel sets in $(x,z)$ by the same boundary estimates. Its derivative is
+\[
+ (x-X_a)[S(x)-S(X_a)]=-\frac{r(x-X_a)^2}{(1-x)(1-X_a)}.
+\]
+The only trajectory on which this vanishes has $x=X_a$ and $E=S(X_a)$. Thus $Y_f=\Yh-\Delta(X_a)$. When $X_a\ne\Xh$, $L_T/T\to\Delta(X_a)>0$ with the original benchmark. A finite limit in (8) depends on aligning incentives.
+
+After removal, comparison with $\ell$ gives $\limsup x(t)\le x_b<X_a$. The proof of Corollary~\ref{cor:imit} applies with $X_a$ in place of $\Xh$, so $Y_b=G(\ell)=\Yh-\Delta(x_b)$. Factor the difference to obtain
+\[
+ \Delta(X_a)-\Delta(x_b)
+ =\frac{(X_a-x_b)(X_a-X^\dagger)}{1-X_a},
+ \qquad X^\dagger=1-\frac{q^2}{1-x_b}=w+(1-w)\ell .
+\]
+For a feasible retention rate the relevant stock interval is $x_b<X_a<x_s(e_1)$. A reversal inside this interval requires $X^\dagger<x_s(e_1)$, since $x_b<\Xh<X^\dagger$. For Table~\ref{tab:sharing}, $x_b=17/32$, $X^\dagger=7/10$ and $x_s(e_1)=19/24$. Thus $6/19<a<8/17$ is the interval covered by the corollary. On its lower part, $a<5/14$, removal increases consumption. As a check, we integrated (4)--(6) in both groves for all five rows, starting from A and the $\varepsilon=0$ distribution in Appendix C, respectively. At time 2000 the stocks and daily flows were within $10^{-9}$ of the predicted limits. The calculation assigns no value to the fall in the stock itself.\qedmark
+
+\subsection{Reaching a floor from below}
+\begin{corollary}[Maintenance and recovery]\label{cor:recovery}
+Under the assignment rules of Theorem~\ref{th:floor}, start at $0<x_0<c<1$ and impose the floor only upon arrival. Reaching $c$ in finite time and maintaining it thereafter is possible exactly when $\ell<S(c)$. The fastest policy uses $\ell$ until arrival.
+\end{corollary}
+
+\noindent\textit{Proof.} The largest stock path uses $\ell$. If $\ell>S(c)$ it is bounded above by $\max\{x_0,x_s(\ell)\}<c$ for $\ell<1-r$ and decreases otherwise. At equality uniqueness prevents this path from hitting its stationary point in finite time. If $\ell<S(c)$ the drift under $\ell$ has a positive minimum on $[x_0,c]$. Separation gives
+\[
+ T_{\min}(x_0,c)=\int_{x_0}^c\frac{dx}{h(x)x[(1-x)(1-\ell)-r]}.
+\]
+At arrival switch to $e_c$. For $x_0=0.4$, $c=0.55$ and $\ell=0.1$, the times are $1.125$ and $2.166$ model days in groves I and II. Under imitation at $x_0=c=0.55$ and $E(0)=0.7402$, (4) gives $\dot x(0)=-0.0388245$ in I and $-0.0174710$ in II.\qedmark
 
 \paragraph{Capacity versus frequency}
-If $s$ is a cap on the fraction using schedule $0.1$, the smallest feasible mean is $0.1s+0.6(1-s)$. At $c=0.55$, $S(c)=7/12$, so feasibility requires $s\ge(0.6-7/12)/0.5=1/30$. For the optimum it requires $s\ge(0.6-0.5)/0.5=1/5$. Both thresholds are attainable by assigning the remainder to $0.6$. With unrestricted capacity and a binding feasible floor above $\Xh$, substituting $x_s(e_c)=c$ gives the cost in Section~\ref{sec:imp}.
+If $s$ is a cap on the fraction using schedule $0.1$, the smallest feasible mean is $0.1s+0.6(1-s)$. At $c=0.55$, $S(c)=7/12$, so feasibility requires $s\ge(0.6-7/12)/0.5=1/30$. For the optimum it requires $s\ge(0.6-0.5)/0.5=1/5$. Both thresholds are attainable by assigning the remainder to $0.6$. With unrestricted capacity and a binding feasible floor above $\Xh$, substituting $x_s(e_c)=c$ gives the daily cost $(c-\Xh)^2/(1-c)$. All feasible floors at or below $\Xh$ then leave the optimal long-run average unchanged.
+
+\paragraph{Allowing idle time}
+Suppose a family can shorten either activity in a surviving schedule. Denote mean fishing time by $F$. Then $F\le 1-\ell$, $E+F\le1$ and $Y=xE+wF$. Equation (4) with $d=xE$ still holds. This relaxation tests whether compulsory gathering drives the infeasibility in Table~\ref{tab:floor}.
+
+\begin{corollary}[Unused working time]\label{cor:idle}
+Let $x_m=1-\sqrt r$. If $0<c\le x_m\le\ell$ and $x_0\ge c$, free assignment with the option to shorten activities attains a maximal long-run average of $x_m^2+w(1-\ell)$.
+\end{corollary}
+\begin{proof}
+With $Z$ from Appendix A, $\dot Z=H-xE$ and $Z(x(t))\ge Z(c)$. Consequently the upper limit of average consumption is bounded by $\max_{x\ge c}H(x)+w(1-\ell)$. The surplus $H=x-rx/(1-x)$ peaks at $x_m$ with $H(x_m)=x_m^2$. Assign schedule $\ell$, retain all its fishing time and reduce gathering to $E=x_m$. Since $x_s(x_m)=x_m$, the stock approaches the maximizer monotonically without violating the floor.
+\end{proof}
+For $\ell=0.6$ and $c=0.55$, even $E=S(c)=7/12$ and $F=0.4$ suffice for maintenance. At the floor this leaves $1/60$ of a day unused and yields $0.420833\ldots$. The optimum with idle time gives $0.421475$ per day, $3.66\%$ below $0.4375$. With the original full set, $0.4375$ remains optimal under this relaxation since $F\le1-E$ and the bound of Appendix B still applies. With the restricted full-day schedules the floor was infeasible. The $4.29\%$ loss compares two full-day scenarios without a floor.
 
 \section{Limits of the adjustment formula}
 Equation (8) rests on two steps. In Appendix B, the instantaneous shortfall is a sum of two time derivatives. Convergence then fixes the terminal values of both terms. The following extensions illustrate how either step can fail. We retain the original benchmark $\Yh$ so that the shortfalls remain comparable.
@@ -173,7 +431,7 @@ Two groves with the same mature stock $x_0$ may differ in the number of saplings
 \]
 where $D_T$ is the relative entropy of the initial projection $\pi$ defined in Appendix B with respect to the distribution at time $T$. If more trees mature than the instantaneous model implies, holding deaths fixed, then $g_t>0$ and the correction is negative over that interval. Even if both groves converge to the same target, the correction can depend on the entire recruitment history. Equal initial mature stocks no longer guarantee that the biological terms cancel.
 
-\paragraph{Loss of a rare skill}
+\paragraph{Loss of a rare routine}
 Consider a finite number of families with stochastic imitation and no innovation. Let the stock follow (4) continuously with the realized, piecewise constant effort $E(t)$. The last family practicing a schedule may abandon it before anyone copies it if another schedule pays more. Under imitation alone the loss is permanent. In Table~\ref{tab:villages}, losing the schedule $e=0.1$ leaves $E\ge0.6$ forever, whereas $\Eh=0.5$. No distribution over the remaining schedules satisfies the constraint defining $D_*$. The original minimizer assigns positive mass to the lost schedule, so its relative entropy with respect to the surviving population becomes infinite.
 
 The food shortfall itself stays finite at every finite horizon. To see what happens later, observe that (4) with $E\ge0.6$ implies

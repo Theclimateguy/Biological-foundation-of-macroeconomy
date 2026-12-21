@@ -2,180 +2,113 @@
 \input{style.tex}
 \begin{document}
 \thispagestyle{plain}
-\noindent{\sffamily\small\color{accent}EVOLUTIONARY ECONOMICS \hfill PREPRINT \quad 20 December 2026}\par
+\noindent{\sffamily\small\color{accent}EVOLUTIONARY ECONOMICS \hfill PREPRINT \quad 21 December 2026}\par
 \medskip
 \noindent{\displayface\color{ink}\fontsize{20}{24}\selectfont\raggedright Natural Capital, Social Learning, \\and the Economic Value of Adaptive Capacity\par}
 \medskip
 \noindent\textbf{Nazar Sotiriadi}\quad\href{https://orcid.org/0009-0006-1116-896X}{ORCID 0009-0006-1116-896X}\par
 \noindent{\small Independent researcher, Moscow, Russia. This preprint has not been peer reviewed.}\par
 \medskip
-\noindent{\small\textbf{Abstract}\quad After a fire, two villages have equally depleted groves and spend the same share of their time gathering nuts. Why might one village face a larger food shortage during recovery? We study households that divide their time between gathering and fishing and imitate neighbors who consume more. When fishing specialists are rare, other households have few opportunities to learn from them. Under a sharing rule that sustains the optimal allocation, we show how much of the cumulative consumption shortfall reflects the initial stock of trees and how much reflects the initial distribution of work schedules. We identify when a change in regeneration speed leaves the gap between villages unchanged. If a skill disappears entirely, the loss can persist even when a manager can freely reassign labor. We derive the lowest attainable long-run loss and the condition for maintaining a minimum stock. In a numerical example, losing one fishing schedule reduces the highest sustainable consumption by 4.29 percent.\par}
+\noindent{\small\textbf{Abstract}\quad How much food does a community forgo while a useful practice spreads? Consider two villages with equally depleted groves. Their households spend the same average time gathering nuts, with the same variation across families. Yet in our model one village loses the equivalent of nearly two extra days of sustainable consumption per household during recovery. Few families there still follow a schedule that leaves most of the day for fishing. When households copy neighbors who eat better and the sharing rule rewards sustainable effort, we can separate the cost of rebuilding the grove from the cost of changing work routines. As the fishing routine becomes rare, its leading cost equals the time it takes to spread multiplied by the daily loss that would persist if it disappeared. A manager who assigns full working days can use the routine to protect the grove. Under imitation, the outcome depends on how much of the harvest gatherers keep. When they keep little, losing the routine can raise long-run consumption while leaving fewer trees.\par}
 \smallskip
 \noindent{\small\textbf{Keywords} Social learning, replicator dynamics, renewable resources, natural capital, adaptive capacity, relative entropy\par}
 \noindent{\small\textbf{JEL} C62, C73, D83, Q20\par}
 \medskip{\color{rulecolour}\hrule}
 \section{Introduction}
-One household in a thousand spends most of its day fishing. In a village that usually lives on nuts, that schedule may seem unimportant. After a fire damages the grove, it gives other families a way to feed themselves while leaving more seeds to germinate. What happens if the last household following that schedule gives it up?
+A fire has left two villages with trees on 40\% of suitable sites. In both, families spend 74.02\% of their time gathering nuts. Gathering time varies just as much across families in each village. Yet in village A only one family in a thousand spends most of the day fishing. In B, twenty-one do. Which village will recover at lower cost?
 
-These questions concern two different losses. A rare skill takes time to spread. A lost skill can put a sustainable allocation beyond reach. We measure both in units of food per household. In the first case we integrate the difference between sustainable and actual consumption, allowing surpluses to offset deficits. In the second we ask how much of the gap would persist even if a manager could assign households to any surviving work schedule.
+In our model, B loses less food. When a damaged grove makes fishing attractive, families in B are more likely to meet a neighbor whose fishing routine they can copy. As they switch, more seeds remain in the grove. If the last practitioner disappears, everyone can still fish, but nobody can demonstrate that particular schedule.
 
-Theorem~\ref{th:capital} establishes when the living stock admits a measure of capital with constant depreciation. Theorem~\ref{th:loss} separates the cost of rebuilding that stock from the cost of learning. Theorem~\ref{th:sep} identifies the precise restriction behind the separation. Theorem~\ref{th:floor} gives the highest long-run consumption compatible with the remaining skills and a minimum stock. All numerical examples are model calculations.
+The distinction matters for policy. A manager can always leave an available routine unused. Households imitate whoever eats better. If the community shares the harvest, the routine that pays a family most may leave the village with less food. We quantify both the cost of waiting for a routine to spread and the consequences of losing it. All numbers are model calculations.
 
 \subsection{Related literature and contribution}
-Resource economics connects individual returns to the evolution of a productive stock \citep{r12,r34,r1}. Wealth accounting asks whether changes in assets can sustain consumption \citep{r29}. We ask what a stock measure can preserve when gross output, harvest and the calendar are fixed. The change of coordinates is standard in control theory \citep{r2}. The economic restriction becomes visible in two groves with identical sustainable yields but different responses to a change in harvest.
+The economics of renewable resources links private returns to stock dynamics \citep{r12,r34,r1}. Wealth accounting and the valuation of biodiversity ask how assets support future consumption \citep{r29,brock}. Here we value access to different ways of using the same asset.
 
-In the \textit{Journal of Evolutionary Economics}, \citet{r4} coupled harvesting strategies to resource dynamics and studied equilibrium and stability. \citet{r32} placed this approach in a broader account of economic and environmental change. Institutions can sustain cooperation through rewards, social pressure or enforcement \citep{r15,j.jeem.2006.10.006,r17,j.rie.2017.02.004}. Environmental feedback can generate cycles, and its effects depend on relative speeds and on how resource availability enters payoffs \citep{r16,r5,r35}. We hold the sharing rule fixed and compare the consumption paths of populations that reach the same stock and mean effort.
+In this journal, \citet{r4} studied the stability of harvesting strategies as resource stocks change. \citet{r32} placed this interaction in the broader context of evolutionary economics. Feedback can produce cycles and make outcomes sensitive to the speed of environmental change \citep{r16,r5,r35}. Our question concerns villages that ultimately reach the same stock and average effort. How much food does each forgo on the way?
 
-Replicator dynamics and imitation link the frequency of a practice to its relative success \citep{r18,r19}. Social transmission allows skills to persist across households \citep{r27}. We rule out innovation and experimentation \citep[compare][]{r28}. A logarithmic dependence on initial frequency has precedents in the cost of selection \citep{haldane}. Here the rare schedule need only reach a fraction of the population, and its scarcity can be hidden by identical means and variances.
+A close parallel is the production loss in Eq.~(12) of \citet{r9}. Their expression combines an initial stock adjustment with the growth of the winning replicator. Here several routines coexist. We show how their initial frequencies determine the cost of adjustment and when the biological part of that cost cancels in comparisons between villages.
 
-The closest production identity is Eq.~(12) of \citet{r9}. Their cumulative production gap in a flow reactor contains an initial mass correction and the log change in the concentration of the winning replicator. Our logarithmic term averages changes in schedule frequencies over a target mixture. Its weights follow from an information projection \citep{r21,r7}. Standard learning identities compare a fixed strategy with actual play along the same payoff path \citep{r33,r8}. Our benchmark evaluates consumption at a different stock. Theorem~\ref{th:sep} shows when a stock term and a constant multiplier suffice to bridge that difference.
+\section{Choosing between the grove and the river}
+A nut can feed a family today or seed a tree. Fishing leaves more seeds to germinate. As trees return, gathering becomes more rewarding (Fig.~\ref{fig:1}). Fish availability stays fixed.
 
-\section{Measuring natural capital}
-Let $x$ denote mature trees per unit area, $P(x)$ the flow of nuts, $A(x)$ the probability that an undisturbed nut becomes a mature tree, and $B(x)$ the flow of tree deaths. Each nut contains one seed. Initially we ignore maturation delays. If species $j$ removes $d_j$ nuts per unit time and each removed nut has probability $a_j(x)$ of producing a tree locally, then for $d=\sum_jd_j\le P$,
-\begin{equation}
- \dot x=A(P-d)+\sum_j a_jd_j-B=AP-B-\sum_j(A-a_j)d_j .
-\end{equation}
-Assume these probabilities are independent of the amount harvested. A transfer of harvest $\Delta$ from species $k$ to $j$ changes recruitment by $(a_j-a_k)\Delta$. With unrestricted reallocation and $P>0$, total harvest suffices exactly when the $a_j$ coincide. We take $a_j=0$ henceforth. Figure~\ref{fig:1} connects this accounting to household decisions. Appendix A derives the large-population approximation.
+Families copy a neighbor's entire work schedule \citep{winter,r27}. The larger the neighbor's consumption advantage, the faster the routine spreads \citep{r18,r19}. We exclude experimentation \citep[compare][]{r28}. Fixed boat departures and gathering shifts might make it difficult to copy only part of a schedule. We examine shorter shifts in Section~\ref{sec:imp}.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{figures/cycle.pdf}
-\caption{How sharing today's harvest changes tomorrow's grove. Families imitate one another's ways of dividing their working day. Their collective choices determine the harvest and hence the number of seeds left to regenerate the grove. The changing grove, in turn, alters the relative rewards of the two occupations}\label{fig:1}
+\caption{How a household decision changes the grove. Sharing affects which routine pays best. Imitation then changes how much the village gathers and how many seeds remain}\label{fig:1}
 \end{figure}
-Assume $P,A,B$ are positive and continuously differentiable on an open interval. The flow of nuts needed to replace deaths is $R$. When the surplus $H$ is nonnegative, harvesting it maintains the stock.
-\begin{equation}
- R=B/A,\qquad H=P-R,\qquad \dot x=A(x)[H(x)-d].
-\end{equation}
-Measuring trees in seed equivalents gives $Z(x)=\int_{x_{\rm ref}}^x du/A(u)$ and $\dot Z=H-d$. Requiring the coefficient of harvest to equal $-1$ fixes $Z$ up to an additive constant. More generally, an increasing differentiable coordinate with positive derivative can give $\dot Z=G(Z)-d$ for every harvest exactly when the drift is affine in $d$ with continuous negative slope.
 
-Can we also retain measured gross output? For a given $\delta>0$, seek $K=\phi(x)$ satisfying, for all $0\le d\le P(x)$,
-\begin{equation}
- \dot K=F(K)-d-\delta K,\qquad F(\phi(x))=P(x).
-\end{equation}
-\begin{theorem}[Constant depreciation]\label{th:capital}
-Such a $C^1$ measure with $\phi'>0$ exists if and only if
-\[
- \lambda(x):=A(x)\frac{d}{dx}\left(\frac{B(x)}{A(x)}\right)\equiv\delta .
-\]
-\end{theorem}
-\begin{proof}
-Comparing two harvests at the same stock gives $\phi'A=1$. Matching the remaining terms gives $\delta\phi=R$. Differentiation yields the test. Conversely, $K=R/\delta$ satisfies (3) under this condition.
-\end{proof}
-Thus $R$ must be affine in $Z$ with slope $\delta$. Under an increasing change of coordinates both drift coefficients acquire the same derivative factor, which cancels in $\lambda=dR/dZ$. Estimating $A=-\Delta\dot x/\Delta d$ requires exogenous variation in harvest at matched densities. Sustainable yields alone cannot identify $\lambda$.
+Each family keeps its fish and 40\% of its nuts. The village divides the rest equally. A full day in the damaged grove yields 0.40 food units, compared with 0.25 on the river. For an individual family, only 0.16 of the day's gathering is private. Since its share of the common pool is effectively independent of its own effort, the family gains by fishing.
 
-\subsection{Two groves}
-Normalize $x\in(0,1)$ to the fraction of occupied sites and set $P=x$. With $0<r<1$, consider
-\begin{equation}
- \dot x=h(x)[(1-x)(x-d)-rx],\qquad h_{\rm I}=1,\quad h_{\rm II}=1-x .
-\end{equation}
-Without harvest, grove I follows the colonization model of \citet{r3}. In grove II the vacancy fraction scales both establishment and mortality. In both, $R=rx/(1-x)$ and $P=R/(r+R)$. Yet $\lambda=rh(x)/(1-x)$ is constant only in grove II (Fig.~\ref{fig:2}). There $K=x/(1-x)$ gives $\dot K=K/(1+K)-d-rK$. In grove I the right side is multiplied by $1+K$. Changing clocks would also rescale consumption and learning (Appendix A).
+At 62.5\% tree cover, gathering pays the family as much as fishing. With half the working day spent gathering on average, the stock then holds steady and consumption reaches its highest sustainable level, 0.4375 units per household per day. We chose the sharing rule to align private incentives with this outcome \citep{r6}. Section~\ref{sec:sharing} varies it.
+
+\subsection{What the stock tells us}
+We compare the two villages under each of two growth patterns. At any given tree density and harvest, new trees appear and old trees die more slowly in grove II than in grove I. Both rates fall in the same proportion. The groves therefore support the same sustainable harvest at each density, yet their recovery times can differ (Fig.~\ref{fig:2}).
+
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{figures/stocks.pdf}
-\caption{What a sustainable harvest cannot tell us. At $r=3/16$ both groves yield the same surplus $H$ per unit of time at every sustainable density. The right panel shows the change in the seed requirement per unit increase in $Z$. The units of $\lambda$ are inverse time}\label{fig:2}
+\caption{Two groves with the same sustainable harvest. The left panel shows how much can be harvested while holding tree cover constant. The right shows how the seed requirement for replacement ($R$) changes per extra unit of stock in seed equivalents ($Z$). Only grove II has a constant rate}\label{fig:2}
 \end{figure}
-\section{Sharing, learning and adjustment}
-A household gathers $x$ units of food per day in the grove or catches $w$ on the river. Fish availability and land per household are fixed. Schedule $i$ allocates a fraction $e_i$ of the day to gathering. With population shares $p_i$, mean effort is $E=\sum_i p_i e_i$ and $d=xE$. Each household keeps its fish and a fraction $a$ of its nuts. The remainder is shared equally. Individual and mean consumption are
-\begin{equation}
- c_i=w(1-e_i)+axe_i+(1-a)xE,\qquad Y=w+(x-w)E .
-\end{equation}
-Households are infinitesimal. A household copies a randomly encountered neighbor at rate $b>0$ times the positive consumption advantage. Netting opposite flows gives
-\begin{equation}
- \dot p_i=bp_i(e_i-E)(ax-w),\qquad \dot E=b\,\operatorname{Var}_p(e)(ax-w).
-\end{equation}
-Sharing cancels from $Y$ at fixed effort but changes incentives. When $ax<w<x$, gathering feeds the village better while fishing feeds the individual better.
 
-At constant effort $0\le E<1-r$, (4) converges to $x_s(E)=1-r/(1-E)$ from every interior stock. For $E\ge1-r$ the stock tends to zero. With $0<w<1-r$, maximizing $G(E)=w(1-E)+Q(E)$, where $Q(E)=E x_s(E)$, gives
-\begin{equation}
- q=\sqrt{r(1-w)},\quad \Xh=1-q,\quad \Eh=1-r/q,\quad \Yh=1+r-2q .
-\end{equation}
-Appendix B proves that even time-varying effort cannot improve this long-run average. For schedules to coexist there, set $a=w/\Xh=\Eh Q'(\Eh)/Q(\Eh)$. This applies the cooperative allocation principle of \citet{r6} to sustainable output. We assume compliance. For $w=1/4$ and $r=3/16$, the nut harvest alone peaks at $x=1-\sqrt r\simeq0.567$. Including fish raises the optimal stock to $0.625$ and gives $a=2/5$.
+To see why this matters for capital accounting, count the seeds needed to replace dying trees. Constant depreciation requires each additional unit of stock, measured in seed equivalents, to add the same amount to that requirement. Only grove II passes this test if gross output and calendar time are preserved (Theorem~\ref{th:capital}). Sustainable yields alone cannot reveal the difference.
 
-\subsection{The cost of learning}
-Let $L_T=\int_0^T(\Yh-Y(t))\,dt$. Assume $0\le e_1<\dots<e_n\le1$, $p_i^0>0$, $\sum_i p_i^0=1$ and $e_1<\Eh<e_n$. Define the least change in relative entropy needed to reach the target mean by
-\[
- D_*=\min_{\substack{m_i\ge0,\ \sum m_i=1\\ \sum m_i e_i=\Eh}}
-      \sum_i m_i\ln(m_i/p_i^0),\qquad 0\ln0=0 .
-\]
-\begin{theorem}[Cumulative shortfall]\label{th:loss}
-Under these assumptions let $0<x_0<1$ and let $h$ be positive, bounded above and $C^1$ on $(0,1)$. For $a=w/\Xh$, the coupled system (4)--(6) converges to $(\Xh,\Eh)$ in stock and mean effort. With $v=q/r$,
-\begin{equation}\label{eq:loss}
- \boxed{\displaystyle L_\infty=
- \underbrace{(v-1)\int_{x_0}^{\Xh}\frac{du}{u\,h(u)}}_{\text{initial stock}}
- +\underbrace{\frac{v}{ba}D_*}_{\text{initial schedules}} .}
-\end{equation}
-\end{theorem}
-The stock term is negative when $x_0>\Xh$. The schedule term is nonnegative. For communities differing only in their initial shares, a common change in $h$ cancels from the gap, even though it changes both paths. A probability interpretation of establishment also requires $h(x)(1-x)\le1$.
-
-Let $\pi$ minimize the divergence in the definition of $D_*$ and $D_t=D(\pi\Vert p(t))$. At the current stock and transfer, the advantage of the mixture $\pi$ over actual consumption is $(\Eh-E)(ax-w)=-\dot D_t/b$. Appendix B proves convergence to $\pi$ and converts this comparison to the sustainable benchmark in (8).
-
-\section{When do stock and learning costs separate?}
-Replace the return $x$ in (5)--(6) by $P(x)$ and put $d=P(x)E$. For positive continuous $P,A,B$ on an interval let $S=H/P$ and $m=AP$. Then
-\[
- \dot x=m(x)[S(x)-E],\qquad Y=w+(P(x)-w)E.
-\]
-Where feasible, $S$ is the effort that holds the stock constant. Take a target $x_*$ with $X=P(x_*)>w>0$, $e=S(x_*)\in(e_1,e_n)$, $a=w/X$, and $Y_*=w+(X-w)e$. For any fixed positive mixture $\pi$ of mean $e$, (6) gives $\dot D_t=ba(E-e)(P-X)$.
-
-\begin{theorem}[Separation criterion]\label{th:sep}
-For a given constant $\gamma$, an identity
-\[
- Y_*-Y=\frac{d}{dt}W(x(t))-\frac{\gamma}{ba}\dot D_t
-\]
-holds at every interior state for some $C^1$ function $W$ if and only if
-\begin{equation}\label{eq:criterion}
- [P-w-\gamma(P-X)](e-S)=e(P-X)
-\end{equation}
-throughout the stock interval.
-\end{theorem}
-\begin{proof}
-Matching coefficients of $E$ forces $mW'=C_\gamma:=P-w-\gamma(P-X)$. Integrating $W'=C_\gamma/m$ leaves the residual
-\[
- Y_*-Y-\dot W+\frac{\gamma}{ba}\dot D_t=C_\gamma(e-S)-e(P-X).
-\]
-It vanishes exactly under \eqref{eq:criterion}.
-\end{proof}
-Since $e>0$ and $X>w$, $C_\gamma$ cannot vanish under \eqref{eq:criterion}. Thus $S=e-e(P-X)/C_\gamma$ must have this specific fractional linear form. In (4), $\gamma=v$ gives $C_\gamma=(v-1)(1-x)$. Regeneration speed enters $W$ alone. Appendix C shows that preserving the optimum and its first-order condition need not preserve \eqref{eq:criterion}. The criterion concerns a pointwise identity. A limiting formula also requires convergence.
-
-\section{From a rare skill to a lost skill}\label{sec:rare}
-Both communities in Table~\ref{tab:villages} spend $74.02\%$ of their time gathering, with variance $0.01920396$. Only schedule $0.1$ devotes most of the day to fishing. One household in a thousand follows it in A, compared with twenty-one in B. Figure~\ref{fig:3} shows the adjustment in A.
+\section{The cost of waiting for a routine to spread}\label{sec:wait}
+Table~\ref{tab:villages} shows the four schedules. The two villages start with different shares on all four, yet the same mean and variance of gathering time (Appendix C). Only the first schedule leaves most of the day for fishing. In grove I its share reaches 10\% after 24.60 days in A and 6.56 days in B.
 \begin{table}[htbp]
-\caption{Initial distribution of families and cumulative food shortfall}\label{tab:villages}
+\caption{How families divide their time and how much food they lose during recovery}\label{tab:villages}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
 \toprule
-&\multicolumn{4}{c}{Fraction of day gathering}&\multicolumn{2}{c}{$L_\infty$ at $x_0=0.4$}\\
+&\multicolumn{4}{c}{Fraction of day gathering}&\multicolumn{2}{c}{Loss per family}\\
 \cmidrule(lr){2-5}\cmidrule(l){6-7}
-Families per thousand & 0.1 & 0.6 & 0.7 & 0.9 & Grove I & Grove II\\\midrule
-Community A & 1&410&180&409&2.2447&2.7147\\
-Community B & 21&90&580&309&1.4038&1.8738\\
+Initial shares per 1,000 & 0.1 & 0.6 & 0.7 & 0.9 & Grove I & Grove II\\\midrule
+Village A & 1&410&180&409&2.2447&2.7147\\
+Village B & 21&90&580&309&1.4038&1.8738\\
 \bottomrule
 \end{tabular*}
 
-\noindent Model calculations with $w=1/4$, $r=3/16$, $b=4$, $a=2/5$. One unit of food is the amount a family gathers in a full day when every suitable site is occupied.\end{table}
+\noindent Both villages start at 40\% tree cover. One food unit is a full day's gathering at complete cover. Losses include offsetting surpluses.\end{table}
+
+We measure each day's shortfall against sustainable consumption. We count later surpluses against earlier deficits, with no discounting. When the optimal gathering share lies strictly between the available extremes and sharing aligns incentives, the accumulated shortfall has two parts (Theorem~\ref{th:loss}, Eq.~\eqref{eq:loss}).
+\[
+ L_\infty = \underbrace{L_{\rm stock}}_{\text{initial state of the grove}}
+           + \underbrace{\kappa D_*}_{\text{initial mix of routines}} .
+\]
+The first term measures the cost of rebuilding the stock. It becomes a credit if the grove starts above its target. Many mixes of routines can produce the optimal average. To calculate the second term, find the mix closest to the starting one, using relative entropy as the measure of distance $D_*$. Expanding a very rare routine carries particular weight. The multiplier $\kappa$ converts this distance into food units. Faster imitation reduces it.
+
+Changing from grove I to grove II adds 0.4700 units to the cost in each village. It leaves the difference at 0.8409 units, about 1.92 days of sustainable consumption per household. Both villages start with the same stock, so the change in the first term is identical. The second is independent of regeneration speed. Figure~\ref{fig:3} shows how these losses accumulate in A.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{figures/paths.pdf}
-\caption{Community A in two groves. Initially, 40\% of sites are occupied. The horizontal line on the left marks $\Xh=0.625$. Labels on the right give the limiting shortfall per family from (8). Both groves share the same clock and imitation rate $b=4$}\label{fig:3}
+\caption{Recovery in village A. The horizontal line marks optimal tree cover. The labels on the right give cumulative losses per household in the long run. A declining curve means that a period of higher consumption offsets some of the earlier deficit}\label{fig:3}
 \end{figure}
-The gap in cumulative food losses is $0.8409$ units per household in either grove. Moving from I to II adds $(v-1)\ln[(1-x_0)/(1-\Xh)]=0.4700$ to each shortfall. At least a fifth of households must follow the first schedule to reach $\Eh=0.5$. As its initial share $\varepsilon$ falls with the first two moments fixed, $L_\infty=\frac14\ln(1/\varepsilon)+O(1)$ (Appendix C). This limit concerns a continuum. At zero frequency imitation cannot recover the schedule.
 
-\subsection{What can a manager still achieve?}
-Suppose a manager can assign any surviving schedule at no cost. In a continuum of households, mixing the two extreme schedules allows any measurable $E(t)\in[\ell,u]\subset[0,1]$. This replaces (6) while retaining (4), (5) and the assumptions on $r,w,h$ in Theorem~\ref{th:loss}. The manager must maintain $x(t)\ge c$ from $0<c\le x_0<1$, a viability constraint in the sense of \citet{j.ecolecon.2007.02.036}. Here $S(c)=1-r/(1-c)$.
+A planner with a deadline sees a different picture. After 20 days the gaps are 0.3493 units in grove I and 0.1492 in grove II. By day five, A has lost slightly more than B in grove I and slightly less in grove II. The cancellation holds for the signed total over an infinite horizon. Counting deficits alone or discounting later food also changes the comparison (Table~\ref{tab:timing}).
 
-\begin{theorem}[The value of feasible schedules]\label{th:floor}
-A policy meeting the stock floor exists exactly when $\ell\le S(c)$. If feasible, let $e_c$ be the closest point to $\Eh$ in $[\ell,\min\{u,S(c)\}]$. Constant effort $e_c$ attains the highest long-run average consumption over all feasible paths, and
-\begin{equation}\label{eq:floor}
- \sup_E\limsup_{T\to\infty}\frac1T\int_0^T Y(t)\,dt=G(e_c),
- \qquad \Yh-G(e_c)=\frac{(1-w)(e_c-\Eh)^2}{1-e_c}.
-\end{equation}
-Without a floor, project onto $[\ell,u]$ if $\ell<1-r$. For $\ell\ge1-r$ without a floor the stock tends to zero and the best average is $w(1-\ell)$.
-\end{theorem}
-Appendix E proves the bound for time-varying assignments. Table~\ref{tab:floor} illustrates the distinction between a delay and a permanent loss. Removing schedule $0.1$ lowers the best average by $3/160$, or $4.29\%$, even with free reassignment. The stock falls by $15\%$ relative to the original optimum under the best constant policy.
+When does this accounting work? At every tree density, the change in output per gatherer must match a specific change in the effort the grove can sustain (Theorem~\ref{th:sep}). If the multiplier on the learning term is positive, the target maximizes stationary consumption (Corollary~\ref{cor:sep}). A small change in regeneration can preserve the local optimum and still break the split (Appendix C).
+
+\subsection{How much does rarity cost?}
+Suppose the remaining routines would force too much gathering if the first routine disappeared. For a while, a village with very few practitioners behaves almost as if it had none. Let $\varepsilon$ be their initial share, $g$ their growth rate when rare near the state reached in their absence, and $\Delta_b$ the daily shortfall in that state. As the initial share falls toward zero, the leading cost is
+\[
+ L_\infty \sim
+ \underbrace{\Delta_b}_{\text{food lost per day}}\,
+ \underbrace{\frac{\ln(1/\varepsilon)}{g}}_{\text{time needed to spread}} .
+\]
+Logarithmic costs and waiting times are familiar from selection and invasion models \citep{haldane,champ}. In our example, each day spent near the state without the routine costs about 0.01875 food units per family. Corollary~\ref{cor:time} shows that the error in this approximation stays bounded even in the example with fixed mean and variance.
+
+The model treats population shares as continuous. In this example, any positive initial share of the fishing routine allows the village to regain the optimum. With no practitioner left, the daily loss persists. The length of the planning horizon therefore matters even when a planner knows which routines survive.
+
+\section{What can a manager preserve?}\label{sec:imp}
+A manager can assign any surviving schedule immediately and at no cost. This gives an upper bound on what the community can achieve. It removes the wait for imitation. Each family still works a full day on a single schedule.
+
+Without the first schedule, even the family that fishes most spends 60\% of the day gathering. The village can no longer reach the optimal 50\%. Without a stock floor, maximum long-run consumption falls by 4.29\% and the corresponding stock by 15\% (Table~\ref{tab:floor}). Varying assignments over time cannot improve that average (Theorem~\ref{th:floor}). In this case imitation eventually attains the same bound because the least intensive surviving schedule pays best as the stock declines (Corollary~\ref{cor:imit}).
 \begin{table}[htbp]
-\caption{Optimal constant assignments and long-run outcomes}\label{tab:floor}
+\caption{Best long-run outcomes when a manager assigns full working days}\label{tab:floor}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
 \toprule
-Available effort & Floor & Effort & Stock & Food per day\\\midrule
+Gathering range & Stock floor & Gathering & Tree cover & Daily food\\\midrule
 $[0.1,0.9]$ & None & 0.500 & 0.62500 & 0.43750\\
 $[0.6,0.9]$ & None & 0.600 & 0.53125 & 0.41875\\
 $[0.1,0.9]$ & 0.55 & 0.500 & 0.62500 & 0.43750\\
@@ -183,8 +116,38 @@ $[0.6,0.9]$ & 0.55 & \multicolumn{3}{c}{Infeasible}\\
 $[0.1,0.9]$ & 0.70 & 0.375 & 0.70000 & 0.41875\\
 \bottomrule
 \end{tabular*}
-Parameters as in Table~\ref{tab:villages}. Each floor scenario starts at or above its floor. The initial stock of 0.4 in Table~\ref{tab:villages} would require prior recovery.
+Time and tree cover are fractions. Each floor applies from the start, with tree cover already at or above the floor. The villages in Table~\ref{tab:villages} would first need to recover.
 \end{table}
+
+\subsection{Maintaining a stock and restoring it}
+Suppose trees must occupy at least 55\% of sites. At that boundary the grove can sustain gathering for at most $7/12$ of the day. Let $\ell$ be the smallest mean gathering share the manager can arrange and $S(c)$ the share that keeps the stock at the target $c$. Following \citet{j.ecolecon.2007.02.036}, distinguish holding a target from reaching it from below. Corollary~\ref{cor:recovery} gives two tests.
+\[
+ \ell\le S(c)\quad\text{for maintenance},\qquad
+ \ell<S(c)\quad\text{for recovery in finite time}.
+\]
+At equality even the fastest recovery path approaches the target without reaching it. At 55\% cover, the manager can maintain the stock by assigning one family in thirty to the fishing routine and the rest to the 60\% gathering schedule. Recovery in finite time requires more capacity. Achieving the optimal average effort requires at least one in five. These are capacities under assignment. Starting at the boundary, both villages would immediately fall below it under imitation.
+
+Flexibility in working hours matters for conservation \citep{hughes}. Even after the first routine disappears, a manager can maintain the target by keeping fishing at 40\% of the day and leaving just $1/60$ of the day idle. The infeasibility in Table~\ref{tab:floor} thus depends on the obligation to gather for all remaining time. Appendix E derives the recovery time and the optimum with shorter shifts (Corollary~\ref{cor:idle}).
+
+\subsection{When households choose for themselves}\label{sec:sharing}
+Institutions affect which practices survive \citep{r15,j.jeem.2006.10.006,r17,j.rie.2017.02.004}. Stronger incentives for restraint can have unexpected conservation effects \citep{mankat}, and withdrawing an option can benefit participants in adoption games \citep{apt}. In our model the sign of the consumption effect turns on how much of their harvest gatherers keep.
+\begin{table}[htbp]
+\caption{How losing the fishing routine changes long-run consumption under imitation}\label{tab:sharing}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Share kept & Tree cover & All routines & After loss & Change\\\midrule
+$1/3$  & 0.75000 & 0.37500 & 0.41875 & $+0.04375$\\
+$5/14$ & 0.70000 & 0.41875 & 0.41875 & $0.00000$\\
+0.38   & 0.65789 & 0.43434 & 0.41875 & $-0.01559$\\
+0.40   & 0.62500 & 0.43750 & 0.41875 & $-0.01875$\\
+0.42   & 0.59524 & 0.43531 & 0.41875 & $-0.01656$\\
+\bottomrule
+\end{tabular*}
+Tree cover is shown for all four routines. It falls to 0.53125 in every row after the first routine disappears. The last three columns report daily food per household and its change. No floor applies.
+\end{table}
+
+If families keep a third, fishing spreads so far that the village forgoes sustainable food. Removing the fishing routine raises daily consumption from 0.375 to 0.41875, while tree cover falls from 75\% to 53.125\%. If families keep 40\%, removing it reduces both food and tree cover. Corollary~\ref{cor:share} puts the break-even share at $5/14$, about 35.7\%. A manager can leave an available option unused. Imitating households respond to private returns.
 
 \input{discussion.tex}
 \appendix
